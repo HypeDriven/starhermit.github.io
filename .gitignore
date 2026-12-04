@@ -21,7 +21,9 @@ GEMINI.md
 node_modules/
 __pycache__/
 
-# Release-only downloads: published as GitHub release assets by deploy_starhermit_production.sh
+# Client builds are GitHub release assets, never committed (the publish scripts stage them outside
+# this repo); these names are ignored in case one is copied here by hand.
 # (the APK is also over GitHub's 100 MB per-file git limit)
 downloads/StarHermit-android.apk
 downloads/StarHermit-linux-x86_64.tar.gz
+downloads/StarHermit-macos-universal.zip
