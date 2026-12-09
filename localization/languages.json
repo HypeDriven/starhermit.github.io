@@ -920,5 +920,16 @@
     "language": "Язык",
     "play": "Играть",
     "og_locale": "ru_EE"
+  },
+  "uk": {
+    "code": "uk",
+    "name": "Українська",
+    "flag": "/img/flags/ua.svg",
+    "dir": "ltr",
+    "prefix": "/uk",
+    "language": "Мова",
+    "play": "Грати в",
+    "play_free_game": "Грати безкоштовно в {game}",
+    "og_locale": "uk_UA"
   }
 }

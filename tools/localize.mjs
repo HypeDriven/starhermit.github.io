@@ -98,14 +98,17 @@ if(mode==='prepare'){
 }else if(mode==='render'){
  const cache=JSON.parse(await readFile(location,'utf8'));
  const {pages,strings}=await corpus();
- const manifest={languages:Object.keys(languages),engine:'Google Translate; static machine translations',pages:{},experiment_hash:sha(await readFile(resolve(root,'experiment.js'),'utf8'))};
+ const manifest={languages:Object.keys(languages),engine:'Static machine translations',pages:{},experiment_hash:sha(await readFile(resolve(root,'experiment.js'),'utf8'))};
  for(const lang of Object.keys(languages)){
   const t=value=>{
    const original=normalize(value);if(lang==='en'||protectedNames.has(original))return value;
    const game=original.match(/^Play (Crown & Chasm|Blind Magus|Null Range)$/);
    if(game)return languages[lang].play+' '+game[1];
    const freeGame=original.match(/^Play (.+) free$/);
-   if(freeGame&&protectedNames.has(freeGame[1]))return t('Play free')+' '+freeGame[1];
+   if(freeGame&&protectedNames.has(freeGame[1])){
+    const template=languages[lang].play_free_game;
+    return template?template.replace('{game}',()=>freeGame[1]):t('Play free')+' '+freeGame[1];
+   }
    const result=overrides[lang]?.[original]??cache[lang]?.[sha(original)];
    if(typeof result!=='string'||(!result.trim()&&!/^(the|a|an)$/i.test(original)))throw new Error(`Missing ${lang}: ${original}`);
    return result;

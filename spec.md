@@ -18,7 +18,7 @@ calls no API of its own; the only third-party runtime dependency is Google Analy
 | `style.css` | Shared styling and the privacy page shell |
 | `home.css` | Homepage layout, art-led hero, game cards, publishing panel and responsive styling |
 | `robots.txt` | Allows public pages and assets to search engines and AI search crawlers; excludes development tools and workspace documentation, and advertises the sitemap. |
-| `sitemap.xml` | Lists the English homepage/privacy policy and all 114 translated URLs (58 languages, 116 URLs); excludes prototypes, downloads, fragment links and authenticated subdomains. |
+| `sitemap.xml` | Lists the English homepage/privacy policy and all 116 translated URLs (59 languages, 118 URLs); excludes prototypes, downloads, fragment links and authenticated subdomains. |
 | `llms.txt` | A concise public site guide with factual playing/publishing information and official links, including sign-in, age requirements and the payment roadmap. Supplementary discovery information, not an indexing or ranking guarantee. |
 | `img/observatory.webp`, `img/observatory-mobile.webp`, `img/observatory-mark.svg` | Wide hero artwork, a closer mobile crop, and the observatory mark used for navigation and favicons. |
 | `img/starhermit-social.svg`, `img/starhermit-social.png` | The observatory artwork and StarHermit wordmark composed into a 1200 × 630 social preview. Regenerate with `rsvg-convert img/starhermit-social.svg -o img/starhermit-social.png`. |
@@ -101,14 +101,14 @@ test window, preview URLs, GA4 events, rollout and analysis. Standard GA4 remain
 
 ## Localization
 
-The homepage and privacy policy have 58 language editions. English keeps `/` and `/privacy.html`;
-57 translated pairs live at `/<language>/` and `/<language>/privacy.html`. Existing URLs remain stable,
+The homepage and privacy policy have 59 language editions. English keeps `/` and `/privacy.html`;
+58 translated pairs live at `/<language>/` and `/<language>/privacy.html`. Existing URLs remain stable,
 including Brazilian Portuguese at `/pt/` and shared Spanish at `/es/` for Spain, Colombia, Chile,
 Argentina and Ecuador. Shared French, Dutch and German also cover Belgium; Singapore has English,
 Simplified Chinese, Malay and Tamil. Finnish and Swedish cover Finland. Hong Kong has separate
 Traditional Chinese (`zh-HK`) and written Cantonese (`yue-HK`) editions, alongside English and the
 existing Simplified Chinese edition. The remaining national-language additions are German, Japanese,
-Dutch, Italian, Finnish, Swedish, Estonian and Vietnamese.
+Dutch, Italian, Finnish, Swedish, Estonian, Vietnamese and Ukrainian (`uk`).
 
 Recognized regional and Indigenous language editions include Catalan/Valencian, Basque, Galician,
 Occitan, West Frisian, Limburgish, Danish, Breton, Corsican, Friulian, Slovenian, Greek, Albanian,
@@ -117,7 +117,7 @@ Batak Toba, Makassarese, Betawi, Hmong, Khmer, Quechua, Guaraní, Aymara, Veneti
 Lombard, Sicilian and Luxembourgish. Russian is also available for Estonia’s recognized Russian
 minority. Hindi, Arabic, Bengali and Urdu remain available.
 
-`localization/regions.json` records all 18 requested regions, available shared language editions,
+`localization/regions.json` records 19 regions, available shared language editions,
 primary sources, and outstanding dedicated translations. Recognition includes national/co-official
 status and regional, minority or heritage protection; these are not equivalent legal statuses.
 The configured service does not cover every recognized language: examples include Low German,
@@ -135,10 +135,10 @@ restores it on the English homepage before analytics initialization. Explicit de
 retain their language. Translated footers identify machine translation and link to the English original.
 Arabic and Urdu use right-to-left layouts; country flags are image assets, independent of emoji fonts.
 
-`localization/languages.json` supplies native names, directions, flag paths, localized play verbs,
+`localization/languages.json` supplies native names, directions, flag paths, localized play labels,
 Open Graph locales, and translation-service identifiers when they differ from the public BCP 47 tag.
 `tools/localize.mjs` generates static translated prose, metadata, JSON-LD, canonical and hreflang links,
-and a sitemap of all 116 public URLs. English HTML is the source of truth; generated additions have
+and a sitemap of all 118 public URLs. English HTML is the source of truth; generated additions have
 `localization` comment markers.
 `tools/localization-cache.json` stores translations, and `localization/manifest.json` records clean
 English source hashes and the experiment script's hash. Game titles, brands, IDs, dashboard play links,

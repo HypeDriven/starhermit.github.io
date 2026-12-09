@@ -57,9 +57,10 @@
     "lmo",
     "scn",
     "lb",
-    "ru"
+    "ru",
+    "uk"
   ],
-  "engine": "Google Translate; static machine translations",
+  "engine": "Static machine translations",
   "pages": {
     "index.html": {
       "url": "/",

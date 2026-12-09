@@ -603,5 +603,17 @@
       "https://mofa.gov.vn/dan-toc-ngon-ngu"
     ],
     "note": "Hmong uses the Latin script supported by the translator. Minority-language protection is distinct from nationwide official status."
+  },
+  "UA": {
+    "name": "Ukraine",
+    "flag": "/img/flags/ua.svg",
+    "languages": [
+      "uk"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://www.rada.gov.ua/print/170777.html"
+    ]
   }
 }

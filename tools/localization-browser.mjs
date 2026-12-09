@@ -11,6 +11,7 @@ const locales=localeCodes.map(code=>{
  if(!languages[code])throw new Error(`Unknown test locale: ${code}`);
  return languages[code];
 });
+const switchLocale=localeCodes.find(code=>code!=='en'&&code!=='ar')||'fr';
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.webp':'image/webp','.json':'application/json'};
 const server=createServer(async(req,res)=>{
  try{
@@ -79,10 +80,10 @@ try{
   await page.screenshot({path:`/tmp/starhermit-language-menu-${width}.png`});
   await page.keyboard.press('Escape');assert.equal(await page.locator('.language-picker').getAttribute('open'),null);
   await page.locator('.language-picker summary').click();
-  await page.locator('.language-option[data-language="fr"]').click();
-  await page.waitForURL('**/fr/?ref=test#play');
-  assert.equal(await page.evaluate(()=>localStorage.getItem('starhermit-language')),'fr');
-  await page.goto(base+'/');await page.waitForURL('**/fr/');
+  await page.locator(`.language-option[data-language="${switchLocale}"]`).click();
+  await page.waitForURL(`**/${switchLocale}/?ref=test#play`);
+  assert.equal(await page.evaluate(()=>localStorage.getItem('starhermit-language')),switchLocale);
+  await page.goto(base+'/');await page.waitForURL(`**/${switchLocale}/`);
   await page.locator('.english-original').click();await page.waitForURL(base+'/');
   assert.equal(await page.evaluate(()=>localStorage.getItem('starhermit-language')),'en');
   await context.close();
