@@ -457,6 +457,7 @@
     "prefix": "/ja",
     "language": "言語",
     "play": "プレイ",
+    "play_free_game": "「{game}」を無料でプレイ",
     "og_locale": "ja_JP"
   },
   "nl": {
@@ -492,12 +493,12 @@
   "sv": {
     "code": "sv",
     "name": "Svenska",
-    "flag": "/img/flags/fi.svg",
+    "flag": "/img/flags/se.svg",
     "dir": "ltr",
     "prefix": "/sv",
     "language": "Språk",
     "play": "Spela",
-    "og_locale": "sv_FI"
+    "og_locale": "sv_SE"
   },
   "et": {
     "code": "et",
@@ -549,6 +550,17 @@
     "play": "遊玩",
     "og_locale": "zh_HK",
     "translate_code": "zh-TW"
+  },
+  "zh-TW": {
+    "code": "zh-TW",
+    "name": "繁體中文（台灣）",
+    "flag": "/img/flags/tw.svg",
+    "dir": "ltr",
+    "prefix": "/zh-TW",
+    "language": "語言",
+    "play": "遊玩",
+    "play_free_game": "免費遊玩《{game}》",
+    "og_locale": "zh_TW"
   },
   "yue-HK": {
     "code": "yue-HK",
@@ -624,12 +636,12 @@
   "da": {
     "code": "da",
     "name": "Dansk",
-    "flag": "/img/flags/de.svg",
+    "flag": "/img/flags/dk.svg",
     "dir": "ltr",
     "prefix": "/da",
     "language": "Sprog",
     "play": "Spil",
-    "og_locale": "da_DE"
+    "og_locale": "da_DK"
   },
   "br": {
     "code": "br",
@@ -931,5 +943,93 @@
     "play": "Грати в",
     "play_free_game": "Грати безкоштовно в {game}",
     "og_locale": "uk_UA"
+  },
+  "lt": {
+    "code": "lt",
+    "name": "Lietuvių",
+    "flag": "/img/flags/lt.svg",
+    "dir": "ltr",
+    "prefix": "/lt",
+    "language": "Kalba",
+    "play": "Žaisti",
+    "play_free_game": "Žaisti „{game}“ nemokamai",
+    "og_locale": "lt_LT"
+  },
+  "lv": {
+    "code": "lv",
+    "name": "Latviešu",
+    "flag": "/img/flags/lv.svg",
+    "dir": "ltr",
+    "prefix": "/lv",
+    "language": "Valoda",
+    "play": "Spēlēt",
+    "play_free_game": "Spēlēt „{game}” bez maksas",
+    "og_locale": "lv_LV"
+  },
+  "nb": {
+    "code": "nb",
+    "name": "Norsk bokmål",
+    "flag": "/img/flags/no.svg",
+    "dir": "ltr",
+    "prefix": "/nb",
+    "language": "Språk",
+    "play": "Spill",
+    "play_free_game": "Spill {game} gratis",
+    "og_locale": "nb_NO"
+  },
+  "pl": {
+    "code": "pl",
+    "name": "Polski",
+    "flag": "/img/flags/pl.svg",
+    "dir": "ltr",
+    "prefix": "/pl",
+    "language": "Język",
+    "play": "Zagraj w",
+    "play_free_game": "Zagraj w {game} za darmo",
+    "og_locale": "pl_PL"
+  },
+  "cs": {
+    "code": "cs",
+    "name": "Čeština",
+    "flag": "/img/flags/cz.svg",
+    "dir": "ltr",
+    "prefix": "/cs",
+    "language": "Jazyk",
+    "play": "Hrát",
+    "play_free_game": "Hrát {game} zdarma",
+    "og_locale": "cs_CZ"
+  },
+  "ro": {
+    "code": "ro",
+    "name": "Română",
+    "flag": "/img/flags/ro.svg",
+    "dir": "ltr",
+    "prefix": "/ro",
+    "language": "Limbă",
+    "play": "Joacă",
+    "play_free_game": "Joacă {game} gratuit",
+    "og_locale": "ro_RO"
+  },
+  "ga": {
+    "code": "ga",
+    "name": "Gaeilge",
+    "flag": "/img/flags/ie.svg",
+    "dir": "ltr",
+    "prefix": "/ga",
+    "language": "Teanga",
+    "play": "Imir",
+    "play_free_game": "Imir {game} saor in aisce",
+    "og_locale": "ga_IE"
+  },
+  "bg": {
+    "code": "bg",
+    "name": "Български",
+    "flag": "/img/flags/bg.svg",
+    "dir": "ltr",
+    "prefix": "/bg",
+    "language": "Език",
+    "play": "Играй",
+    "play_free_game": "Играй {game} безплатно",
+    "og_locale": "bg_BG"
   }
 }

@@ -19,6 +19,32 @@
     "Game Publishing": "Kev tshaj tawm kev ua si",
     "GAME PUBLISHING": "KEV TSHAJ TAWM KEV UA SI"
   },
+  "ga": {
+    "Play in your browser. No downloads.": "Imir i do bhrabhsálaí. Gan aon íoslódáil.",
+    "Play free": "Imir saor in aisce",
+    "Play Now": "Imir anois",
+    "Play Free Now": "Imir saor in aisce anois",
+    "Sign Up / Sign In": "Cláraigh / Sínigh isteach"
+  },
+  "ja": {
+    "Primary": "メインナビゲーション",
+    "Play in your browser. No downloads.": "ブラウザですぐに遊べます。ダウンロード不要。",
+    "Browse Games": "ゲーム一覧",
+    "Security": "セキュリティ"
+  },
+  "zh-TW": {
+    "Machine-translated from English.": "由英文機器翻譯。",
+    "Primary": "主要導覽",
+    "Developers": "開發者",
+    "Play in your browser. No downloads.": "在瀏覽器直接遊玩，無須下載。",
+    "Featured game": "精選遊戲",
+    "Play free": "免費遊玩",
+    "Sign In to Publish": "登入後發佈",
+    "Developer Docs": "開發者文件",
+    "Home": "首頁",
+    "Play Now": "立即遊玩",
+    "Play Free Now": "立即免費遊玩"
+  },
   "zh-HK": {
     "Privacy Policy — StarHermit": "私隱政策 — StarHermit",
     "Privacy": "私隱",

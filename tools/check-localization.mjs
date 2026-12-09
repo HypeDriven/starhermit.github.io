@@ -10,7 +10,10 @@ const manifest=JSON.parse(await readFile(resolve(root,'localization/manifest.jso
 const byURL=new Map();
 const languageCodes=Object.keys(languages);
 assert.deepEqual(manifest.languages,languageCodes);
-assert.deepEqual(Object.keys(regions).sort(),['DE','JP','BE','BR','SG','FR','HK','NL','CO','IT','FI','CL','AR','ES','EE','ID','EC','VN','UA'].sort());
+assert.deepEqual(Object.keys(regions).sort(),[
+ 'DE','JP','BE','BR','SG','FR','HK','NL','CO','IT','FI','CL','AR','ES','EE','ID','EC','VN','UA',
+ 'GB','LT','DK','LV','NO','PL','SE','CZ','RO','IE','BG','CH','TW',
+].sort());
 for(const [region,config] of Object.entries(regions)){
  assert.ok(config.languages.length,`${region} has no national languages`);
  assert.ok(config.sources.length,`${region} has no language coverage sources`);

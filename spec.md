@@ -101,14 +101,30 @@ test window, preview URLs, GA4 events, rollout and analysis. Standard GA4 remain
 
 ## Localization
 
-The homepage and privacy policy have 59 language editions. English keeps `/` and `/privacy.html`;
-58 translated pairs live at `/<language>/` and `/<language>/privacy.html`. Existing URLs remain stable,
+The homepage and privacy policy have 68 language editions. English keeps `/` and `/privacy.html`;
+67 translated pairs live at `/<language>/` and `/<language>/privacy.html`. Existing URLs remain stable,
 including Brazilian Portuguese at `/pt/` and shared Spanish at `/es/` for Spain, Colombia, Chile,
 Argentina and Ecuador. Shared French, Dutch and German also cover Belgium; Singapore has English,
 Simplified Chinese, Malay and Tamil. Finnish and Swedish cover Finland. Hong Kong has separate
 Traditional Chinese (`zh-HK`) and written Cantonese (`yue-HK`) editions, alongside English and the
-existing Simplified Chinese edition. The remaining national-language additions are German, Japanese,
-Dutch, Italian, Finnish, Swedish, Estonian, Vietnamese and Ukrainian (`uk`).
+existing Simplified Chinese edition. Taiwan Mandarin has a Traditional Chinese edition at `/zh-TW/`.
+Taiwanese Hokkien (Taigi) is pending a dedicated translation. Japanese is available at `/ja/`.
+Other national-language editions include German, Dutch, Italian, Finnish, Swedish, Estonian,
+Vietnamese and Ukrainian (`uk`).
+
+Coverage for Ukraine's diplomatic supporters uses the 20 highest-scoring European countries in the
+April 2026 Razumkov Centre expert survey that endorsed the September 2026 joint declaration on
+Ukraine. The survey measures overall support and the declaration establishes diplomatic backing.
+In survey order, the countries are the United Kingdom, Germany, Lithuania, Estonia, Denmark, France,
+Latvia and Norway (tied), Poland, Sweden, the Netherlands, Finland, Czechia, Romania, Italy, Spain,
+Ireland, Bulgaria, Switzerland and Belgium.
+[Razumkov Centre survey, pp. 13–14](https://razumkov.org.ua/images/2026/04/28/2026_European_integration_April_ENGL.pdf#page=13) ·
+[September 2026 joint declaration](https://www.eeas.europa.eu/eeas/ukraine-press-stakeout-hrvp-kaja-kallas-eu27-member-states-andrii-sybiha-ukrainian-minister-foreign_en)
+
+This adds Lithuanian (`lt`), Latvian (`lv`), Norwegian Bokmål (`nb`), Polish (`pl`),
+Czech (`cs`), Romanian (`ro`), Irish (`ga`) and Bulgarian (`bg`). Norway also shares the
+Northern Sámi edition, Ireland shares English, and Switzerland shares German, French and Italian.
+Norwegian Nynorsk and Romansh are pending dedicated translations.
 
 Recognized regional and Indigenous language editions include Catalan/Valencian, Basque, Galician,
 Occitan, West Frisian, Limburgish, Danish, Breton, Corsican, Friulian, Slovenian, Greek, Albanian,
@@ -117,7 +133,7 @@ Batak Toba, Makassarese, Betawi, Hmong, Khmer, Quechua, Guaraní, Aymara, Veneti
 Lombard, Sicilian and Luxembourgish. Russian is also available for Estonia’s recognized Russian
 minority. Hindi, Arabic, Bengali and Urdu remain available.
 
-`localization/regions.json` records 19 regions, available shared language editions,
+`localization/regions.json` records 32 regions, available shared language editions,
 primary sources, and outstanding dedicated translations. Recognition includes national/co-official
 status and regional, minority or heritage protection; these are not equivalent legal statuses.
 The configured service does not cover every recognized language: examples include Low German,
@@ -138,7 +154,7 @@ Arabic and Urdu use right-to-left layouts; country flags are image assets, indep
 `localization/languages.json` supplies native names, directions, flag paths, localized play labels,
 Open Graph locales, and translation-service identifiers when they differ from the public BCP 47 tag.
 `tools/localize.mjs` generates static translated prose, metadata, JSON-LD, canonical and hreflang links,
-and a sitemap of all 118 public URLs. English HTML is the source of truth; generated additions have
+and a sitemap of all 136 homepage and privacy URLs. English HTML is the source of truth; generated additions have
 `localization` comment markers.
 `tools/localization-cache.json` stores translations, and `localization/manifest.json` records clean
 English source hashes and the experiment script's hash. Game titles, brands, IDs, dashboard play links,

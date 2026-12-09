@@ -615,5 +615,185 @@
     "sources": [
       "https://www.rada.gov.ua/print/170777.html"
     ]
+  },
+  "GB": {
+    "name": "United Kingdom",
+    "flag": "/img/flags/gb.svg",
+    "languages": [
+      "en"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/language"
+    ]
+  },
+  "LT": {
+    "name": "Lithuania",
+    "flag": "/img/flags/lt.svg",
+    "languages": [
+      "lt"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/lithuania_en"
+    ]
+  },
+  "DK": {
+    "name": "Denmark",
+    "flag": "/img/flags/dk.svg",
+    "languages": [
+      "da"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/denmark_en"
+    ]
+  },
+  "LV": {
+    "name": "Latvia",
+    "flag": "/img/flags/lv.svg",
+    "languages": [
+      "lv"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/latvia_en"
+    ]
+  },
+  "NO": {
+    "name": "Norway",
+    "flag": "/img/flags/no.svg",
+    "languages": [
+      "nb"
+    ],
+    "regional_languages": [
+      "se"
+    ],
+    "pending_languages": [
+      {
+        "code": "nn",
+        "name": "Norwegian Nynorsk",
+        "reason": "Dedicated translation unavailable in the configured service; requires a language-specific translation source."
+      }
+    ],
+    "sources": [
+      "https://www.regjeringen.no/no/dokumenter/prop.-108-l-20192020/id2701451/?ch=21"
+    ]
+  },
+  "PL": {
+    "name": "Poland",
+    "flag": "/img/flags/pl.svg",
+    "languages": [
+      "pl"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/poland_en"
+    ]
+  },
+  "SE": {
+    "name": "Sweden",
+    "flag": "/img/flags/se.svg",
+    "languages": [
+      "sv"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/sweden_en"
+    ]
+  },
+  "CZ": {
+    "name": "Czechia",
+    "flag": "/img/flags/cz.svg",
+    "languages": [
+      "cs"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/czechia_en"
+    ]
+  },
+  "RO": {
+    "name": "Romania",
+    "flag": "/img/flags/ro.svg",
+    "languages": [
+      "ro"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/romania_en"
+    ]
+  },
+  "IE": {
+    "name": "Ireland",
+    "flag": "/img/flags/ie.svg",
+    "languages": [
+      "ga",
+      "en"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://assets.gov.ie/static/documents/bunreacht-na-heireann-eanair-2020.pdf#page=26"
+    ]
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "flag": "/img/flags/bg.svg",
+    "languages": [
+      "bg"
+    ],
+    "regional_languages": [],
+    "pending_languages": [],
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/bulgaria_en"
+    ]
+  },
+  "CH": {
+    "name": "Switzerland",
+    "flag": "/img/flags/ch.svg",
+    "languages": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "regional_languages": [],
+    "pending_languages": [
+      {
+        "code": "rm",
+        "name": "Romansh",
+        "reason": "Dedicated translation unavailable in the configured service; requires a language-specific translation source."
+      }
+    ],
+    "sources": [
+      "https://www.aboutswitzerland.eda.admin.ch/en/multilingualism"
+    ]
+  },
+  "TW": {
+    "name": "Taiwan",
+    "flag": "/img/flags/tw.svg",
+    "languages": [
+      "zh-TW"
+    ],
+    "regional_languages": [],
+    "pending_languages": [
+      {
+        "code": "nan",
+        "name": "Taiwanese Hokkien (Taigi)",
+        "reason": "Dedicated translation unavailable in the configured service; requires a language-specific translation source."
+      }
+    ],
+    "sources": [
+      "https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3",
+      "https://english.moe.gov.tw/cp-117-40171-b21aa-1.html"
+    ]
   }
 }

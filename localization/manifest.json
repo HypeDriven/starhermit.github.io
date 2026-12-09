@@ -21,6 +21,7 @@
     "ms",
     "ta",
     "zh-HK",
+    "zh-TW",
     "yue-HK",
     "ca",
     "eu",
@@ -58,7 +59,15 @@
     "scn",
     "lb",
     "ru",
-    "uk"
+    "uk",
+    "lt",
+    "lv",
+    "nb",
+    "pl",
+    "cs",
+    "ro",
+    "ga",
+    "bg"
   ],
   "engine": "Static machine translations",
   "pages": {
