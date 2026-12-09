@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Approve a StarHermit sign-in</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #15161a; color: #d6d7dc; margin: 0; padding: 2em 16px; }
+  main { max-width: 32em; margin: 0 auto; }
+  a.button { display: inline-block; margin-top: 1em; padding: .8em 1.4em; border-radius: 6px;
+             background: #2196f3; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
+<main>
+  <h1>Approve a StarHermit sign-in</h1>
+  <p id="text">Another device is showing a StarHermit sign-in code. Continue to approve it where you are signed in.</p>
+  <p><a class="button" id="go" href="https://dashboard.starhermit.com/">Continue</a></p>
+  <p>On Android, the StarHermit app opens these codes itself: use Scan code in its top bar.</p>
+</main>
+<script>
+// Where a sign-in code another device shows points (the clients' QR sign-in).
+// The Android app opens this address itself (an app link); any other browser
+// lands here and goes on to the web client, which asks for the number shown
+// beside the code before anything is approved. The request id travels only
+// after '#', so no server sees it. No analytics or other scripts on this page.
+(function () {
+  var match = /^#r=([A-Za-z0-9_-]{16,64})$/.exec(window.location.hash);
+  var go = document.getElementById('go');
+  history.replaceState(null, '', window.location.pathname);
+  if (!match) {
+    document.getElementById('text').textContent =
+      'No sign-in code found at this address. Scan the code on the other device again.';
+    go.style.display = 'none';
+    return;
+  }
+  go.href = 'https://dashboard.starhermit.com/#qr=' + match[1];
+  window.location.replace(go.href);
+})();
+</script>
+</html>
