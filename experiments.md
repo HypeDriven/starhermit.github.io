@@ -2,14 +2,14 @@
 
 ## Featured-game test
 
-`feature_v2` gives all 14 homepage games an equal chance of filling the featured slot.
+`feature_v2` gave the 14 games on the original homepage an equal chance of filling the featured slot.
 The hero format, game library, and other links stay fixed. Enrolled browsers keep their
 assignment for 90 days. Outside the experiment, the homepage picks a game on each load.
 Known signed-in browsers, browsers that block the assignment cookie, and previews do not enroll.
-Preview any catalog entry with its `data-feature-arm` slug, for example
-`?feature_preview=jewel_cascade`. The former `crown` and `magus` preview aliases still work.
+Preview any playable catalog entry with its `data-feature-arm` slug, for example
+`?feature_preview=riftfront`. The current ranked library has a different set of games.
 
-Enrollment runs November 19 through December 16, 2026 UTC. Measure seven days from
+Enrollment ran November 19 through December 16, 2026 UTC. Measure seven days from
 first exposure and analyze after December 24 UTC, allowing GA4 time to process the last events.
 Use a new experiment ID if this window is missed or treatments change.
 

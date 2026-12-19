@@ -8,7 +8,8 @@
     "Games": "Spultsjes",
     "Game Publishing": "Spultsjes publisearje",
     "GAME PUBLISHING": "SPULTSJES PUBLISEARJE",
-    "SYS.03 // GET STARHERMIT": "SYS.03 // KRIJ STARHERMIT"
+    "SYS.03 // GET STARHERMIT": "SYS.03 // KRIJ STARHERMIT",
+    "Race downhill.": "Race de berch ôf."
   },
   "li": {
     "Game Publishing": "Spelle oetgaeve",
@@ -80,7 +81,10 @@
     "Start a chain reaction.": "連鎖を起こせ！",
     "Another order filled.": "また一つ注文をクリア！",
     "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "地上に城壁を築いて王国を守るか、敵軍を率いて地下から攻め込むか。どちらを選ぶ？",
-    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "プレイマネーのチップでオールインする？ それともブラフでポットを奪う？ ノーリミットのテキサスホールデムに挑もう。"
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "プレイマネーのチップでオールインする？ それともブラフでポットを奪う？ ノーリミットのテキサスホールデムに挑もう。",
+    "3 stars and up. Newer games win ties.": "星3つ以上。同じ評価なら新しいゲームが先に並びます。",
+    "Top rated games": "高評価のゲーム",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "ジェットパックを背負い、砕けた小惑星で5つのエリアを奪い合おう。3か所を守れば戦いを有利に進められる。"
   },
   "zh-TW": {
     "Machine-translated from English.": "由英文機器翻譯。",
@@ -114,7 +118,10 @@
     "Aim for the goal.": "瞄準球門。",
     "Can you score?": "這球能進嗎？",
     "Another order filled.": "又完成了一筆訂單！",
-    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在陽光下築起城牆，守衛王國，或率領敵軍從地下挖隧道突襲。你會選哪一方？"
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在陽光下築起城牆，守衛王國，或率領敵軍從地下挖隧道突襲。你會選哪一方？",
+    "3 stars and up. Newer games win ties.": "只列出 3 星以上的遊戲。評分相同時，新遊戲排在前面。",
+    "Top rated games": "高分遊戲",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "背上噴射背包，在破碎的小行星上爭奪五個區域。守住其中三個就能佔據上風。"
   },
   "zh-HK": {
     "Privacy Policy — StarHermit": "私隱政策 — StarHermit",
@@ -144,7 +151,10 @@
     "Aim for the goal.": "瞄準球門。",
     "Can you score?": "這球能進嗎？",
     "Another order filled.": "又完成了一筆訂單！",
-    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在陽光下築起城牆，守衛王國，或率領敵軍從地下挖隧道突襲。你會選哪一方？"
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在陽光下築起城牆，守衛王國，或率領敵軍從地下挖隧道突襲。你會選哪一方？",
+    "3 stars and up. Newer games win ties.": "只列出 3 星或以上的遊戲。評分相同時，新遊戲排在前面。",
+    "Top rated games": "高分遊戲",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "背上噴射背包，在破碎的小行星上爭奪五個區域。守住其中三個就能佔據上風。"
   },
   "zh-CN": {
     "Trailer": "预告片",
@@ -168,7 +178,10 @@
     "Aim for the goal.": "瞄准球门。",
     "Can you score?": "这球能进吗？",
     "Another order filled.": "又完成了一笔订单！",
-    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在阳光下筑起城墙，守卫王国；或率领敌军从地下挖隧道突袭。你会选哪一方？"
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在阳光下筑起城墙，守卫王国；或率领敌军从地下挖隧道突袭。你会选哪一方？",
+    "3 stars and up. Newer games win ties.": "只列出 3 星及以上的游戏。同分时，新游戏排在前面。",
+    "Top rated games": "高分游戏",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "背上喷气背包，在破碎的小行星上争夺五个区域。守住其中三个就能占据上风。"
   },
   "yue-HK": {
     "Trailer": "預告片",
@@ -235,7 +248,10 @@
     "Start a chain reaction.": "أطلق تفاعلًا متسلسلًا.",
     "Another order filled.": "اكتمل طلب آخر.",
     "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "ابنِ مملكةً مسوّرة تحت الشمس، أو قُد الجيش المنافس واحفر أنفاقًا تحت أسوارها. أيّ طرف ستختار؟",
-    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "راهن بكل رقائقك الافتراضية أو اخدع خصومك لتفوز بمجموع الرهانات في تكساس هولدم بلا حدود."
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "راهن بكل رقائقك الافتراضية أو اخدع خصومك لتفوز بمجموع الرهانات في تكساس هولدم بلا حدود.",
+    "3 stars and up. Newer games win ties.": "٣ نجوم فأكثر. عند تساوي التقييم، تظهر الألعاب الأحدث أولًا.",
+    "Top rated games": "الألعاب الأعلى تقييمًا",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "ارتدِ حقيبة نفاثة وقاتل للسيطرة على خمس مناطق فوق كويكب محطم. احتفظ بثلاث منها لترجح كفتك."
   },
   "pt": {
     "Trailer": "Trailer",
@@ -244,7 +260,10 @@
     "Can you checkmate in one move?": "Xeque-mate em um lance?",
     "Or bet all your chips?": "Ou vai apostar todas as fichas?",
     "Break through the defense.": "Passe pela defesa.",
-    "Aim for the goal.": "Mire no gol."
+    "Aim for the goal.": "Mire no gol.",
+    "3 stars and up. Newer games win ties.": "A partir de 3 estrelas. Em caso de empate, os mais novos aparecem primeiro.",
+    "Top rated games": "Jogos mais bem avaliados",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "Vista a mochila a jato e dispute cinco zonas em um asteroide partido. Controle três delas para ganhar vantagem."
   },
   "de": {
     "Trailer": "Trailer",
@@ -277,7 +296,10 @@
     "Swap two gems.": "Tausche zwei Edelsteine.",
     "Start a chain reaction.": "Löse eine Kettenreaktion aus.",
     "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Errichte ein Königreich mit mächtigen Mauern oder grabe mit der gegnerischen Armee Tunnel darunter. Welche Seite führst du an?",
-    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "Geh mit Spielgeldchips all-in oder hol dir den Pot mit einem Bluff beim No-Limit Texas Hold’em."
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "Geh mit Spielgeldchips all-in oder hol dir den Pot mit einem Bluff beim No-Limit Texas Hold’em.",
+    "3 stars and up. Newer games win ties.": "Ab 3 Sternen. Bei gleicher Wertung stehen neuere Spiele zuerst.",
+    "Top rated games": "Am besten bewertet",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "Kämpfe mit deinem Jetpack um fünf Zonen auf einem zerbrochenen Asteroiden. Halte drei davon, um die Oberhand zu gewinnen."
   },
   "nl": {
     "Trailer": "Trailer",
@@ -411,7 +433,10 @@
     "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Levanta un reino amurallado bajo el sol o dirige al ejército rival y cava túneles bajo sus murallas. ¿Qué bando elegirás?",
     "Switch between light and dark to absorb enemy fire, then flip back to land a devastating spell.": "Alterna entre luz y oscuridad para absorber los ataques enemigos. Vuelve a cambiar para lanzar un hechizo devastador.",
     "The Cold War turns hot. Choose one of 75 armies and bring tanks, ships and aircraft to the front.": "La Guerra Fría estalla en combate. Elige uno de los 75 ejércitos y lleva tanques, barcos y aviones al frente.",
-    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "¿Te lo juegas todo o vas de farol? Llévate el bote en una partida de Texas Hold’em sin límite con fichas de dinero ficticio."
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "¿Te lo juegas todo o vas de farol? Llévate el bote en una partida de Texas Hold’em sin límite con fichas de dinero ficticio.",
+    "3 stars and up. Newer games win ties.": "Desde 3 estrellas. En caso de empate, los más nuevos van primero.",
+    "Top rated games": "Juegos mejor valorados",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "Equípate con una mochila propulsora y lucha por cinco zonas en un asteroide destrozado. Controla tres para inclinar la batalla a tu favor."
   },
   "fr": {
     "Watch where it lands.": "Regardez où elle atterrit.",
@@ -428,11 +453,15 @@
     "Or bet all your chips?": "Ou tout miser ?",
     "Swap two gems.": "Échangez deux gemmes.",
     "Another order filled.": "Encore une commande livrée.",
-    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Bâtissez un royaume fortifié au soleil ou menez l’armée rivale sous ses remparts en creusant des tunnels. Quel camp choisirez-vous ?"
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Bâtissez un royaume fortifié au soleil ou menez l’armée rivale sous ses remparts en creusant des tunnels. Quel camp choisirez-vous ?",
+    "3 stars and up. Newer games win ties.": "À partir de 3 étoiles. À note égale, les plus récents en premier.",
+    "Top rated games": "Les jeux les mieux notés",
+    "Strap on a jetpack and fight for five zones on a shattered asteroid. Hold three and the battle tilts your way.": "Enfilez votre jetpack et disputez cinq zones sur un astéroïde brisé. Gardez-en trois pour prendre l’avantage."
   },
   "co": {
     "Dodge the swarm.": "Schiva u sciame.",
-    "One corn rocket.": "Un razzu di granone."
+    "One corn rocket.": "Un razzu di granone.",
+    "Rewind time.": "Fà vultà u tempu in daretu."
   },
   "id": {
     "Sixteen racetracks.": "Enam belas lintasan balap.",

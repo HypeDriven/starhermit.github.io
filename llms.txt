@@ -4,7 +4,7 @@
 
 ## Playing
 
-The homepage lists free browser games including Crown & Chasm, Blind Magus, Turds, Sky Lobby, and Iron Curtain: 1983. Game links go through the dashboard sign-in and Terms of Service flow. The listed games launch in the browser. No payment card or browser-game installation is needed. Optional desktop clients are available for Windows 10/11, Linux (x86_64), and macOS.
+The homepage ranks games rated at least 3 out of 5 stars by average rating. Newer releases appear first when ratings tie. Playable titles include RIFTFRONT, Smearoo, clickety loop, SimDucky and SimPond. Each has a localized trailer and a direct dashboard link. Unavailable titles are marked. No payment card or browser-game installation is needed. Optional desktop clients are available for Windows 10/11, Linux (x86_64), and macOS.
 
 Accounts use supported sign-in providers, including Google and GitHub. The platform is for people who are at least 18 and have reached the age of legal majority where they live.
 

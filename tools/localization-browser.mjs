@@ -4,6 +4,8 @@ import { createServer } from 'node:http';
 import { resolve, extname } from 'node:path';
 import { chromium } from 'playwright-core';
 import { root, languages } from './localize.mjs';
+import { games } from './game-library.mjs';
+const playable=games.filter(game=>game.live);
 const localeCodes=process.env.LOCALES?.split(',')||Object.keys(languages);
 const widths=process.env.WIDTHS?.split(',').map(Number)||[1440,390];
 const checkHomepage=process.env.PRIVACY_ONLY!=='1';
@@ -63,14 +65,19 @@ try{
      path: width <= 680 ? '/img/observatory-mobile.webp' : '/img/observatory.webp',
     });
     assert.equal(await page.locator('.hero-visual img').evaluate(e=>e.complete&&e.naturalWidth>0),true);
-    assert.match(await page.locator('.hero-feature').getAttribute('href'),/^https:\/\/dashboard\.starhermit\.com\/play\//);
+    const heroURL=new URL(await page.locator('.hero-feature').getAttribute('href'));
+    assert.equal(heroURL.origin,'https://dashboard.starhermit.com');
+    assert.match(heroURL.pathname,/^\/play\/[a-f0-9-]{36}$/);
+    assert.equal(heroURL.searchParams.get('lang'),locale.code);
     assert.equal(await page.locator('.featured-card a').count(),5);
     await page.locator('.more-games > summary').evaluate(summary=>summary.click());
-    assert.equal(await page.locator('.game-tile:visible').count(),9);
-    assert.equal(await page.locator('.trailer-button:visible').count(),15);
+    assert.equal(await page.locator('.ranked-game:visible').count(),games.length);
+    assert.equal(await page.locator('.trailer-button:visible').count(),playable.length+1);
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,`${locale.code} library ${width} overflow`);
     assert.equal(await page.locator('video').getAttribute('src'),null);
     const card=page.locator('[data-feature-arm]').first();
     await card.locator('button').click();
+    assert.equal(await page.locator('.screening a').getAttribute('href'),await card.locator('a').getAttribute('href'));
     await checkCaptions(page,await card.getAttribute('data-feature-arm'),locale.code);
     await page.keyboard.press('Escape');
     await page.waitForSelector('video[src]',{state:'detached'});
@@ -84,7 +91,7 @@ try{
    await page.evaluate(()=>localStorage.setItem('starhermit-language','en'));
    await page.goto(base+'/');
    const arms=await page.locator('[data-feature-arm]').evaluateAll(items=>items.map(item=>item.dataset.featureArm));
-   assert.equal(new Set(arms).size,14);
+   assert.deepEqual(arms,playable.map(game=>game.arm));
    for(const arm of arms){
     await page.goto(base+'/?feature_preview='+arm);
     const feature=page.locator('.hero-feature');
@@ -108,7 +115,7 @@ try{
    }
    await page.goto(base+'/ar/');
    await page.locator('.more-games > summary').click();
-   const tile=page.locator('.game-wall li').last();
+   const tile=page.locator('.game-wall [data-feature-arm]').last();
    await tile.locator('button').click();
    await checkCaptions(page,await tile.getAttribute('data-feature-arm'),'ar');
    assert.equal(await page.locator('#trailer-description').textContent(),await tile.locator('p').textContent());

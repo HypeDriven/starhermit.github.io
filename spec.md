@@ -24,9 +24,11 @@ calls no API of its own; the only third-party runtime dependency is Google Analy
 | `img/starhermit-social.svg`, `img/starhermit-social.png` | The observatory artwork and StarHermit wordmark composed into a 1200 × 630 social preview. Regenerate with `rsvg-convert img/starhermit-social.svg -o img/starhermit-social.png`. |
 | `main.js` | UI behaviour only: a `js` class stamped on `<html>` as its first act (see below), reveal-on-scroll via `IntersectionObserver` (with a no-observer fallback that reveals everything), a `scrolled` class on the nav past the hero fold, and the footer year |
 | `bg.js` | The deep-space background: a single fullscreen WebGL shader pass — Hubble-palette nebula, parallax starfields, a spiral galaxy, and a black hole with accretion disk and gravitational lensing. The camera pans as the page scrolls and keeps gliding while idle. A **lite mode** for coarse-pointer or small screens uses a cheaper shader, a smaller render target and a capped frame rate that drops further when idle. Absent WebGL, the canvas simply stays out of the way. |
-| `img/*.webp` | Featured artwork for Crown & Chasm, Blind Magus, Turds, Sky Lobby and Iron Curtain: 1983, plus a retained Null Range asset. Committed as static assets rather than hotlinked from the API: the API's `/cover` falls back to a favicon or a placeholder for games without one, and original covers can be large PNGs. |
-| `img/games/*.webp` | Game-wall cover assets, 320px square (~16 KB each), named after the game's folder. They were cut from each game's own `cover=` art, or from its uploaded cover where the repo has none. |
-| `trailers/*.mp4` | Fourteen 12-second trailers cut from game captures and artwork, with original instrumental music and a branded title card. Each 960 × 540, 24 fps H.264/AAC file uses the card's `data-feature-arm` value with hyphens in place of underscores. |
+| `img/*.webp` | Original game covers and retained artwork for older homepage experiments. |
+| `img/games/*.webp` | Optimized local covers from game artwork and screenshots. |
+| `tools/game-library.json` | Catalog snapshot with public game IDs, display names, copy, launch availability, creation dates, total stars and vote counts. |
+| `tools/game-library.mjs` | Filters and ranks the snapshot, then renders the English cards, default feature and search metadata before localization. |
+| `trailers/*.mp4` | Twelve-second trailers made from game footage, screenshots and published artwork, with original instrumental music and a branded title card. Each 960 × 540, 24 fps H.264/AAC file uses the card's `data-feature-arm` value with hyphens in place of underscores. |
 | `localization/trailers.json` | Three English caption lines per game, keyed by `data-feature-arm`. The localization build embeds the translated lines in each homepage's `#locale-data`. |
 | `trailers.js` | Connects the selected game to a shared native video dialog, its timed subtitles, description and localized play link. Runs after `experiment.js`. |
 | `downloads/StarHermit.exe` | Frozen at Windows 0.3.17: only for the self-update of Windows clients built before 2026-11-18, which accept only starhermit.com URLs (see `version.json`). The build they take reads `https://engine.starhermit.com/clients/version.json` from then on, so this file is never replaced. The download button links to the asset of the `windows` release on this repo (https://github.com/HypeDriven/starhermit.github.io/releases/download/windows/StarHermit.exe). |
@@ -46,13 +48,17 @@ Client builds are never committed here. The download buttons link to GitHub rele
    ivory serif headings and the warmth of the tower’s amber window carry through to the library and publishing panel.
    “Free online games” and **Browse Games** lead into the library. The featured game has artwork, a description, **Watch trailer** and **Play free**.
    The header offers Games, Developers, Sign In, and the language picker.
-2. **Game library** (`#play`) — five fixed cards plus nine more games in a native disclosure.
-   Each card offers a short description, a direct play link and a separate trailer button.
+2. **Game library** (`#play`) — the top five games followed by a native disclosure for the remaining 49.
+   Each card shows its rank, average rating and description. Live games have a play link and a separate trailer button.
    Video loads only after a visitor requests it. The dialog offers native controls, the game description and a play link that stays available if playback fails.
    Closing the dialog releases the video and returns focus to the button. Without JavaScript the descriptions and game links remain available.
-   The list is a November 18, 2026 snapshot filtered to live games with a production average of at least 2/5 and at least one rating.
-   Every game link goes through `https://dashboard.starhermit.com/play/<game-id>`, which preserves the
-   destination through sign-in and the Terms gate.
+   The December 19, 2026 production snapshot includes 54 public games with at least one vote and an
+   average of 3 stars or higher. The order uses the unrounded average, then catalog creation time
+   (newest first), then game ID. Updates and redeployments do not change the creation date.
+   Viper 11, SagaForge Red and TERRAIN RIDER have failed deployments and appear as unavailable.
+   They keep their ranks but have no launch links, trailer buttons or featured placements.
+   Each playable card, featured game and trailer links to `https://dashboard.starhermit.com/play/<game-id>`.
+   The featured games in the structured data use the same URLs.
 3. **Publishing** (`#developers`) — a short pitch for vibe-coded games, free server access, and creator-chosen
    monetization. The steps are sign in and click **Add Game**. Platform and integration details live in the wiki.
 4. **Native Clients for Better Framerates!** (`#download`) — an initially expanded disclosure with amber Windows, Linux, macOS and Android download buttons and platform requirements.
@@ -64,7 +70,7 @@ The footer links to the dashboard, developer wiki, native clients, Discord, and 
 Both English production pages and their translations have unique titles/descriptions, absolute HTTPS canonical URLs, index/follow
 directives with large image previews, Open Graph/Twitter metadata and static JSON-LD. The homepage
 describes the Organization, WebSite, CollectionPage and five featured VideoGame items in an ItemList;
-the privacy page describes the same Organization/WebSite and its WebPage. Game names, artwork and dashboard play URLs in the ItemList must stay synchronized with the featured selection.
+the privacy page describes the same Organization/WebSite and its WebPage. The ItemList mirrors the top five cards, including average ratings and vote counts.
 No invented ratings, offers or unsupported rich-result claims are included.
 
 The canonical homepage is `https://starhermit.com/`; the privacy policy remains
@@ -76,8 +82,10 @@ permissions. Google AI search uses the same SEO fundamentals rather than special
 
 ### Dashboard handoff
 
-Game links take players directly to the chosen game's dashboard entry. The dashboard manages sign-in,
-account creation and Terms acceptance. The public homepage does not call the catalog API.
+Account and publishing links open the dashboard root. Game links use the new dashboard's
+`/play/<game-id>` route. The site appends `?lang=<language>` to both kinds of links.
+The dashboard handles sign-in and Terms acceptance and retains the selected game through those steps.
+The public homepage does not call the catalog API.
 
 **Discord lives in the footer, never the hero.** It was a hero button once, on an invite
 (`discord.gg/shugC9fMg`) that had expired — so the loudest control on the page led to Discord's
@@ -100,7 +108,7 @@ It must return a guild object with `"expires_at": null` — not a non-null date,
 The homepage uses navy surfaces with amber accents and a filled amber Sign In button.
 The remastered layout keeps a compact library and publishing panel. The privacy page retains the WebGL background.
 
-`experiment.js` gives all 14 homepage games an equal chance of appearing in the featured slot.
+The rotating hero is separate from the ranked library. `experiment.js` selects among the 51 playable games.
 Eligible browsers keep their assignment while other visitors get a random pick on each page load. The art, title, description, trailer and direct play link change as a unit while the rest of the page
 is fixed. The dashboard copy must ship first to record new-account conversion and game launches.
 The historical `hero_v2` enrollment closed November 9, 2026. See `experiments.md` for the current
@@ -161,7 +169,7 @@ Arabic and Urdu use right-to-left layouts; country flags are image assets, indep
 `localization/languages.json` supplies native names, directions, flag paths, localized play labels,
 Open Graph locales, and translation-service identifiers when they differ from the public BCP 47 tag.
 `tools/localize.mjs` generates static translated prose, metadata, JSON-LD, canonical and hreflang links,
-and a sitemap of all 136 homepage and privacy URLs. English HTML is the source of truth; generated additions have
+and a sitemap of all 136 homepage and privacy URLs. English HTML outside the generated game library supplies the remaining copy. Generated locale additions have
 `localization` comment markers.
 `tools/localization-cache.json` stores translations, and `localization/manifest.json` records clean
 English source hashes and the experiment script's hash. Game titles, brands, IDs, dashboard play links,
@@ -214,11 +222,12 @@ narrowed with `LOCALES=se,ru`, `WIDTHS=390`, or
 - **Outbound links rot silently.** Nothing here has a build step that could fail on a dead link —
   an expired Discord invite shipped as the hero's loudest button and stayed there. Re-check every
   outbound link whenever the site is touched.
-- **The `#play` games can go stale.** The 14 games and their IDs are a committed snapshot of the
-  catalog. A removed or redeployed-as-new game leaves a play link that ends on a "no longer in the
-  library" toast, and nothing here will notice. Re-check them when the catalog changes against
-  `GET /api/v1/github-games`, which needs a session. Every linked game must be `deployStatus: live`
-  on its own `<game-id>.starhermit.com` host.
+- **Refresh the catalog snapshot as ratings change.** Match public, enabled games to aggregate
+  ratings by `github:<id>`. Update `tools/game-library.json` using the original `CreatedAt`, sum of stars,
+  vote count and hosted deployment status. Use `live: true` only for games with an active deployment.
+  Add each new game's cover, MP4 and caption lines in `localization/trailers.json` before rebuilding.
+  Run `npm run localize:refresh` for new copy or `npm run localize` for ranking changes, then `npm test`.
+  The homepage is static and does not fetch ratings at runtime.
 - **Keep search and AI-facing copy factual.** Planned checkout, payment methods, refunds and payouts
   must remain labelled as planned in visible copy. Metadata, structured data and `llms.txt` describe
   available functionality. Keep the *platform's* specs (`../starhermit/spec.md` and the sibling clients')

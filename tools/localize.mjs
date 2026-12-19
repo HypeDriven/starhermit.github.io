@@ -1,3 +1,4 @@
+import { games, renderLibrary } from './game-library.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -10,10 +11,15 @@ export const sha=s=>createHash('sha256').update(s).digest('hex');
 export const languages=JSON.parse(await readFile(resolve(root,'localization/languages.json'),'utf8'));
 export const regions=JSON.parse(await readFile(resolve(root,'localization/regions.json'),'utf8'));
 const overrides=JSON.parse(await readFile(resolve(root,'localization/overrides.json'),'utf8'));
-export const trailers=JSON.parse(await readFile(resolve(root,'localization/trailers.json'),'utf8'));
+const captions=JSON.parse(await readFile(resolve(root,'localization/trailers.json'),'utf8'));
+export const trailers=Object.fromEntries(games.filter(game=>game.live).map(({arm})=>{
+ if(captions[arm]?.length!==3)throw new Error('Expected three trailer captions for '+arm);
+ return [arm,captions[arm]];
+}));
 // The separately deployed wiki currently provides only the original ten languages.
 const wikiLanguages=new Set(['en','zh-CN','hi','es','ar','fr','bn','pt','id','ur']);
 const protectedNames=new Set(['STAR','HERMIT','STARHERMIT','StarHermit','Crown & Chasm','Blind Magus','Null Range','Turds','Sky Lobby','Iron Curtain: 1983','Hype Driven Development Inc.','Google','GitHub','Discord','Windows','Linux','macOS','Android','WebAssembly','OAuth']);
+for(const game of games)protectedNames.add(game.name);
 // Registered company/address lines are identifiers, not prose to paraphrase.
 for(const name of ['StarHermit — Hype Driven Development Inc., Vancouver, BC.','102-1275 West 7th Avenue','Vancouver, British Columbia V6H 1B7'])protectedNames.add(name);
 const ui={notice:'Machine-translated from English.',original:'Read the English original'};
@@ -41,9 +47,9 @@ function fields(document){
 export async function corpus(){
  const pages=[];
  for(const path of ['index.html','privacy.html']){
-  const source=clean(await readFile(resolve(root,path),'utf8'));
+  let source=clean(await readFile(resolve(root,path),'utf8'));
+  if(path==='index.html')source=renderLibrary(source);
   const {document}=parseHTML(source);
-  for(const title of document.querySelectorAll('.game-tile-name'))protectedNames.add(normalize(title.textContent));
   pages.push({path,url:path==='index.html'?'/':'/privacy.html',source,hash:sha(source),document,fields:fields(document)});
  }
  const dynamic=[];

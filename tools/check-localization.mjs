@@ -3,7 +3,20 @@ import { access, readFile } from 'node:fs/promises';
 import { parseHTML } from 'linkedom';
 import { resolve } from 'node:path';
 import { root, languages, regions, corpus, sha, trailers } from './localize.mjs';
+import { games } from './game-library.mjs';
 const {pages,strings}=await corpus();
+const snapshot=JSON.parse(await readFile(resolve(root,'tools/game-library.json'),'utf8'));
+const rated=snapshot.filter(g=>g.votes>0&&g.stars/g.votes>=3);
+assert.equal(games.length,rated.length);
+assert.equal(new Set(rated.map(game=>game.id)).size,rated.length);
+for(const [i,game] of games.entries()){
+ const previous=games[i-1];
+ const score=game.stars/game.votes;
+ assert.ok(Number.isFinite(Date.parse(game.created))&&score>=3&&score<=5,game.name);
+ if(!previous)continue;
+ assert.ok(previous.stars/previous.votes>=score,'Rating order: '+game.name);
+ if(previous.stars/previous.votes===score)assert.ok(Date.parse(previous.created)>=Date.parse(game.created),'Newest first: '+game.name);
+}
 const arms=[...pages[0].document.querySelectorAll('[data-feature-arm]')].map(card=>card.dataset.featureArm);
 assert.deepEqual(Object.keys(trailers).sort(),arms.sort());
 for(const arm of arms)await access(resolve(root,'trailers',arm.replaceAll('_','-')+'.mp4'));
@@ -83,6 +96,35 @@ for(const lang of Object.keys(languages))for(const page of pages){
  assert.deepEqual(inline(document),inline(page.document),'Analytics code changed');
  const dashboard=doc=>[...doc.querySelectorAll('a[href*="dashboard.starhermit.com"]')].map(e=>e.getAttribute('href'));
  assert.deepEqual(dashboard(document),dashboard(page.document),'Dashboard destinations changed');
+ const gameLinks=[...document.querySelectorAll('[data-feature-arm] a')].map(a=>a.getAttribute('href'));
+ for(const href of dashboard(document)){
+  if(!gameLinks.includes(href))assert.equal(new URL(href).href,'https://dashboard.starhermit.com/');
+ }
+ if(page.url==='/'){
+  const cards=[...document.querySelectorAll('.ranked-game')];
+  assert.deepEqual(cards.map(card=>card.querySelector('h3').textContent),games.map(game=>game.name));
+  for(const [i,card] of cards.entries()){
+   const game=games[i];
+   assert.equal(card.querySelector('.game-rank span').textContent,'#'+(i+1));
+   assert.equal(card.querySelector('.game-rating').textContent,'★ '+Number((game.stars/game.votes).toFixed(2))+' / 5');
+   assert.equal(card.querySelector('a')?.getAttribute('href'),game.live?'https://dashboard.starhermit.com/play/'+game.id:undefined);
+   assert.equal(card.dataset.featureArm,game.live?game.arm:undefined);
+   assert.equal(Boolean(card.querySelector('.trailer-button')),game.live);
+   assert.equal(Boolean(card.querySelector('.game-status')),!game.live);
+  }
+  assert.equal(new Set(gameLinks).size,arms.length);
+  for(const href of gameLinks)assert.match(href,/^https:\/\/dashboard\.starhermit\.com\/play\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/);
+  assert.equal(document.querySelector('[data-featured-game]').getAttribute('href'),gameLinks[0]);
+  const graph=JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent)['@graph'];
+  const list=graph.find(item=>item['@type']==='ItemList');
+  assert.equal(list.numberOfItems,5);
+  for(const [i,{item}] of list.itemListElement.entries()){
+   assert.equal(item.name,games[i].name);
+   assert.equal(item.aggregateRating.ratingCount,games[i].votes);
+   assert.equal(item.aggregateRating.ratingValue,Number((games[i].stars/games[i].votes).toFixed(2)));
+  }
+  assert.deepEqual(list.itemListElement.map(entry=>entry.item.url),cards.slice(0,list.numberOfItems).map(card=>card.querySelector('a')?.getAttribute('href')));
+ }
  const gameNames=doc=>[...doc.querySelectorAll('.featured-card h3,.game-tile-name')].map(e=>e.textContent);
  assert.deepEqual(gameNames(document),gameNames(page.document));
  const addressLines=doc=>[...doc.querySelectorAll('address')].flatMap(e=>[...e.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent.trim()).filter(s=>/West 7th Avenue|V6H 1B7/.test(s)));
