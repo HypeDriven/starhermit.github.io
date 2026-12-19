@@ -13,24 +13,74 @@
   "li": {
     "Game Publishing": "Spelle oetgaeve",
     "GAME PUBLISHING": "SPELLE OETGAEVE",
-    "SYS.03 // GET STARHERMIT": "SYS.03 // HAOL STARHERMIT"
+    "SYS.03 // GET STARHERMIT": "SYS.03 // HAOL STARHERMIT",
+    "Trailer": "Trailer",
+    "Close trailer": "Sluit de trailer"
   },
   "hmn": {
     "Game Publishing": "Kev tshaj tawm kev ua si",
-    "GAME PUBLISHING": "KEV TSHAJ TAWM KEV UA SI"
+    "GAME PUBLISHING": "KEV TSHAJ TAWM KEV UA SI",
+    "Can you checkmate in one move?": "Ib kauj ruam xwb, checkmate?",
+    "Move your rook to a8.": "Txav tus rook mus rau a8."
   },
   "ga": {
     "Play in your browser. No downloads.": "Imir i do bhrabhsálaí. Gan aon íoslódáil.",
     "Play free": "Imir saor in aisce",
     "Play Now": "Imir anois",
     "Play Free Now": "Imir saor in aisce anois",
-    "Sign Up / Sign In": "Cláraigh / Sínigh isteach"
+    "Sign Up / Sign In": "Cláraigh / Sínigh isteach",
+    "Trailer": "Réamhfhógra",
+    "Close trailer": "Dún an réamhfhógra",
+    "Watch trailer": "Féach ar an réamhfhógra",
+    "Can you checkmate in one move?": "Marbhshá in aon bhogadh?",
+    "Move your rook to a8.": "Bog do chaiseal go a8."
   },
   "ja": {
     "Primary": "メインナビゲーション",
     "Play in your browser. No downloads.": "ブラウザですぐに遊べます。ダウンロード不要。",
     "Browse Games": "ゲーム一覧",
-    "Security": "セキュリティ"
+    "Security": "セキュリティ",
+    "Two realms. One war.": "二つの王国、一つの戦争。",
+    "Build your kingdom.": "王国を築け。",
+    "Or dig beneath it.": "それとも、地下から攻める？",
+    "Dodge the swarm.": "大群をかわせ。",
+    "Choose your first spell.": "最初の呪文を選べ。",
+    "Switch from light to darkness.": "光から闇へ切り替えろ。",
+    "One corn rocket.": "トウモロコシロケットが一本。",
+    "One very bad idea.": "ひらめいたのは最悪の作戦。",
+    "Watch where it lands.": "さあ、どこに落ちる？",
+    "Rush hour starts now.": "ラッシュアワー到来！",
+    "Keep the elevators moving.": "エレベーターを止めるな。",
+    "Can you earn five stars?": "五つ星を獲得できるか？",
+    "Lead your troops into battle.": "部隊を率いて戦場へ。",
+    "Meet your first tenants.": "初めての入居者だ。",
+    "Fill every room.": "全室を満室にしよう。",
+    "Reinvest the rent.": "家賃収入でさらに増築。",
+    "Sixteen racetracks.": "コースは全16種類。",
+    "Who will rule the sewers?": "下水道の王者は誰だ？",
+    "The forest took it all.": "森にすべてを奪われた。",
+    "Choose a place to settle.": "住む場所を決めよう。",
+    "Build a new home together.": "仲間と新しい家を建てよう。",
+    "Build your dream theme park.": "夢のテーマパークを作ろう。",
+    "Attract a crowd.": "大勢のお客さんを呼び込もう。",
+    "Did you hire a cleaner?": "清掃員は雇った？",
+    "Take a seat.": "さあ、席へ。",
+    "Can you checkmate in one move?": "一手で詰ませられる？",
+    "Move your rook to a8.": "ルークをa8へ。",
+    "One overloaded elevator.": "たった一台の昇降機は限界だ。",
+    "Hire a mining crew.": "鉱員を雇おう。",
+    "Keep the ore moving.": "鉱石をどんどん運び出そう。",
+    "Six players. One winner.": "プレイヤーは6人。勝者は1人。",
+    "Will you play it safe?": "手堅くいく？",
+    "Or bet all your chips?": "それともオールイン？",
+    "Break through the defense.": "守備を突破しろ。",
+    "Aim for the goal.": "ゴールを狙え。",
+    "Can you score?": "決められるか？",
+    "Swap two gems.": "宝石を二つ入れ替えよう。",
+    "Start a chain reaction.": "連鎖を起こせ！",
+    "Another order filled.": "また一つ注文をクリア！",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "地上に城壁を築いて王国を守るか、敵軍を率いて地下から攻め込むか。どちらを選ぶ？",
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "プレイマネーのチップでオールインする？ それともブラフでポットを奪う？ ノーリミットのテキサスホールデムに挑もう。"
   },
   "zh-TW": {
     "Machine-translated from English.": "由英文機器翻譯。",
@@ -43,7 +93,28 @@
     "Developer Docs": "開發者文件",
     "Home": "首頁",
     "Play Now": "立即遊玩",
-    "Play Free Now": "立即免費遊玩"
+    "Play Free Now": "立即免費遊玩",
+    "Trailer": "預告片",
+    "Two realms. One war.": "兩個王國，一場戰爭。",
+    "Or dig beneath it.": "或從地下挖過去。",
+    "Dodge the swarm.": "躲開成群的敵人。",
+    "One very bad idea.": "一個餿主意。",
+    "Watch where it lands.": "看它落在哪裡！",
+    "Rush hour starts now.": "尖峰時刻到了！",
+    "Meet your first tenants.": "迎接第一批租客。",
+    "Fill every room.": "讓每間房都住滿人。",
+    "Reinvest the rent.": "用租金繼續擴建。",
+    "Attract a crowd.": "讓遊客蜂擁而至。",
+    "Can you checkmate in one move?": "能一步將死對手嗎？",
+    "Move your rook to a8.": "把車移到 a8。",
+    "Keep the ore moving.": "讓礦石源源不斷地運上來。",
+    "Six players. One winner.": "六名玩家，一名贏家。",
+    "Will you play it safe?": "穩紮穩打？",
+    "Or bet all your chips?": "還是押上全部籌碼？",
+    "Aim for the goal.": "瞄準球門。",
+    "Can you score?": "這球能進嗎？",
+    "Another order filled.": "又完成了一筆訂單！",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在陽光下築起城牆，守衛王國，或率領敵軍從地下挖隧道突襲。你會選哪一方？"
   },
   "zh-HK": {
     "Privacy Policy — StarHermit": "私隱政策 — StarHermit",
@@ -52,6 +123,354 @@
     "Cloud Saves": "雲端存檔",
     "Game Publishing": "遊戲發佈",
     "GAME PUBLISHING": "遊戲發佈",
-    "Multiplayer Relay": "多人遊戲中繼"
+    "Multiplayer Relay": "多人遊戲中繼",
+    "Trailer": "預告片",
+    "Two realms. One war.": "兩個王國，一場戰爭。",
+    "Or dig beneath it.": "或從地下挖過去。",
+    "Dodge the swarm.": "躲開成群的敵人。",
+    "One very bad idea.": "一個餿主意。",
+    "Watch where it lands.": "看它落在哪裡！",
+    "Rush hour starts now.": "尖峰時刻到了！",
+    "Meet your first tenants.": "迎接第一批租客。",
+    "Fill every room.": "讓每間房都住滿人。",
+    "Reinvest the rent.": "用租金繼續擴建。",
+    "Attract a crowd.": "讓遊客蜂擁而至。",
+    "Can you checkmate in one move?": "能一步將死對手嗎？",
+    "Move your rook to a8.": "把車移到 a8。",
+    "Keep the ore moving.": "讓礦石源源不斷地運上來。",
+    "Six players. One winner.": "六名玩家，一名贏家。",
+    "Will you play it safe?": "穩紮穩打？",
+    "Or bet all your chips?": "還是押上全部籌碼？",
+    "Aim for the goal.": "瞄準球門。",
+    "Can you score?": "這球能進嗎？",
+    "Another order filled.": "又完成了一筆訂單！",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在陽光下築起城牆，守衛王國，或率領敵軍從地下挖隧道突襲。你會選哪一方？"
+  },
+  "zh-CN": {
+    "Trailer": "预告片",
+    "Two realms. One war.": "两个王国，一场战争。",
+    "Or dig beneath it.": "或从地下挖过去。",
+    "Dodge the swarm.": "躲开成群的敌人。",
+    "One very bad idea.": "一个馊主意。",
+    "Watch where it lands.": "看它落在哪儿！",
+    "Rush hour starts now.": "早高峰来了！",
+    "Keep the elevators moving.": "别让电梯停下来。",
+    "Meet your first tenants.": "迎接第一批租客。",
+    "Fill every room.": "让每间房都住满人。",
+    "Reinvest the rent.": "用租金继续扩建。",
+    "Attract a crowd.": "让游客蜂拥而至。",
+    "Can you checkmate in one move?": "能一步将死对手吗？",
+    "Move your rook to a8.": "把车移到 a8。",
+    "Keep the ore moving.": "让矿石源源不断地运上来。",
+    "Six players. One winner.": "六名玩家，一名赢家。",
+    "Will you play it safe?": "稳扎稳打？",
+    "Or bet all your chips?": "还是押上全部筹码？",
+    "Aim for the goal.": "瞄准球门。",
+    "Can you score?": "这球能进吗？",
+    "Another order filled.": "又完成了一笔订单！",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "在阳光下筑起城墙，守卫王国；或率领敌军从地下挖隧道突袭。你会选哪一方？"
+  },
+  "yue-HK": {
+    "Trailer": "預告片",
+    "Close trailer": "閂預告片",
+    "Two realms. One war.": "兩個王國，一場戰爭。",
+    "Or dig beneath it.": "又或者喺地下挖條隧道。",
+    "Dodge the swarm.": "避開成班敵人。",
+    "One corn rocket.": "一支粟米火箭。",
+    "One very bad idea.": "一個餿主意。",
+    "Rush hour starts now.": "繁忙時間到喇！",
+    "Keep the elevators moving.": "咪畀啲𨋢停落嚟。",
+    "Can you earn five stars?": "你攞唔攞到五星？",
+    "Sixteen racetracks.": "十六條賽道。",
+    "The forest took it all.": "森林吞噬咗一切。",
+    "Attract a crowd.": "吸引大批遊客。",
+    "Can you checkmate in one move?": "一步就將死對手？",
+    "Hire a mining crew.": "請隊礦工。",
+    "Keep the ore moving.": "不停將礦石運上嚟。",
+    "Six players. One winner.": "六個玩家，一個贏家。",
+    "Will you play it safe?": "穩陣啲玩？",
+    "Or bet all your chips?": "定係押晒所有籌碼？",
+    "Aim for the goal.": "瞄準龍門。",
+    "Can you score?": "入唔入到波？",
+    "Another order filled.": "又搞掂一張單！",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "喺地面築起城牆守住王國，定係帶敵軍挖隧道由地下突襲？你會揀邊邊？",
+    "Switch between light and dark to absorb enemy fire, then flip back to land a devastating spell.": "切換光暗屬性吸收敵人嘅攻擊，再切換返嚟出招，一擊重創對手。",
+    "Fire a corn rocket, blow a hole in the floor and send the other squad straight down the toilet.": "發射粟米火箭，喺地下炸個窿，將對方成隊轟落廁所！",
+    "The morning rush just hit your lobby. Can you keep the lifts moving and earn that fifth star?": "朝早繁忙時間，大堂逼滿人。你可唔可以調度好啲升降機，攞埋第五粒星？",
+    "The Cold War turns hot. Choose one of 75 armies and bring tanks, ships and aircraft to the front.": "冷戰變成真槍實彈嘅戰爭。喺 75 支軍隊入面揀一支，帶住坦克、軍艦同戰機上前線。",
+    "Race a motorized bathtub through the sewers. Save a Turbo Fart for the finish line.": "揸住電動浴缸喺下水道飛馳，留返個 Turbo Fart 衝線！",
+    "Gather a crew of up to eight and carve a town out of the forest before the raiders arrive. Requires a keyboard and mouse.": "同最多七個隊友一齊喺森林起座小鎮，趕喺敵人嚟襲之前做好準備。需要鍵盤同滑鼠。",
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "玩無限注德州撲克，用虛擬籌碼押晒落去，或者靠一招偷雞贏走成個彩池。",
+    "One move left. Swap two gems to set off a chain reaction and finish your order.": "淨返一步！調換兩粒寶石，引發連鎖反應，完成訂單。"
+  },
+  "ar": {
+    "Trailer": "المقطع الدعائي",
+    "Close trailer": "إغلاق المقطع الدعائي",
+    "Build your kingdom.": "ابنِ مملكتك.",
+    "Or dig beneath it.": "أو احفر تحتها.",
+    "Dodge the swarm.": "تفادَ الحشود.",
+    "Switch from light to darkness.": "انتقل من النور إلى الظلام.",
+    "One corn rocket.": "صاروخ من الذرة.",
+    "One very bad idea.": "فكرة سيئة للغاية.",
+    "Watch where it lands.": "راقب أين يهبط.",
+    "Lead your troops into battle.": "قُد قواتك إلى المعركة.",
+    "Fill every room.": "املأ كل غرفة.",
+    "Reinvest the rent.": "أعد استثمار عائدات الإيجار.",
+    "Choose a place to settle.": "اختر مكانًا للاستقرار.",
+    "Build a new home together.": "ابنوا معًا موطنًا جديدًا.",
+    "Build your dream theme park.": "ابنِ مدينة ملاهي أحلامك.",
+    "Attract a crowd.": "اجذب الزوار.",
+    "Take a seat.": "خذ مكانك.",
+    "Can you checkmate in one move?": "كش مات بنقلة واحدة؟",
+    "Move your rook to a8.": "حرّك القلعة إلى a8.",
+    "One overloaded elevator.": "مصعد واحد فوق طاقته.",
+    "Hire a mining crew.": "وظّف فريقًا من عمّال المناجم.",
+    "Keep the ore moving.": "واصل نقل الخام.",
+    "Will you play it safe?": "هل تلعب بحذر؟",
+    "Or bet all your chips?": "أم تراهن بكل ما لديك؟",
+    "Break through the defense.": "اخترق الدفاع.",
+    "Aim for the goal.": "صوّب نحو المرمى.",
+    "Can you score?": "هل ستسجّل هدفًا؟",
+    "Swap two gems.": "بدّل مكان جوهرتين.",
+    "Start a chain reaction.": "أطلق تفاعلًا متسلسلًا.",
+    "Another order filled.": "اكتمل طلب آخر.",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "ابنِ مملكةً مسوّرة تحت الشمس، أو قُد الجيش المنافس واحفر أنفاقًا تحت أسوارها. أيّ طرف ستختار؟",
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "راهن بكل رقائقك الافتراضية أو اخدع خصومك لتفوز بمجموع الرهانات في تكساس هولدم بلا حدود."
+  },
+  "pt": {
+    "Trailer": "Trailer",
+    "The Cold War escalates.": "A Guerra Fria se intensifica.",
+    "Reinvest the rent.": "Reinvista o aluguel.",
+    "Can you checkmate in one move?": "Xeque-mate em um lance?",
+    "Or bet all your chips?": "Ou vai apostar todas as fichas?",
+    "Break through the defense.": "Passe pela defesa.",
+    "Aim for the goal.": "Mire no gol."
+  },
+  "de": {
+    "Trailer": "Trailer",
+    "Build your kingdom.": "Baue dein Königreich auf.",
+    "Or dig beneath it.": "Oder grabe dich darunter durch.",
+    "Switch from light to darkness.": "Wechsle von Licht zu Dunkelheit.",
+    "Watch where it lands.": "Schau, wo sie landet.",
+    "Rush hour starts now.": "Jetzt beginnt der Ansturm.",
+    "Keep the elevators moving.": "Halte die Aufzüge in Bewegung.",
+    "Can you earn five stars?": "Schaffst du fünf Sterne?",
+    "Meet your first tenants.": "Triff deine ersten Mieter.",
+    "Fill every room.": "Fülle jeden Raum.",
+    "Reinvest the rent.": "Investiere die Mieteinnahmen.",
+    "Who will rule the sewers?": "Wer erobert die Kanalisation?",
+    "Choose a place to settle.": "Wähle deinen Siedlungsplatz.",
+    "Build a new home together.": "Baut euch gemeinsam ein Zuhause.",
+    "Build your dream theme park.": "Bau deinen Traumpark.",
+    "Attract a crowd.": "Locke die Massen an.",
+    "Did you hire a cleaner?": "Hast du eine Putzkraft eingestellt?",
+    "Take a seat.": "Nimm Platz.",
+    "Can you checkmate in one move?": "Matt in einem Zug?",
+    "Move your rook to a8.": "Zieh den Turm nach a8.",
+    "Hire a mining crew.": "Wirb Bergleute an.",
+    "Keep the ore moving.": "Fördere weiter Erz.",
+    "Will you play it safe?": "Spielst du auf Sicherheit?",
+    "Or bet all your chips?": "Oder setzt du alle Chips?",
+    "Break through the defense.": "Durchbrich die Abwehr.",
+    "Aim for the goal.": "Ziele aufs Tor.",
+    "Can you score?": "Triffst du?",
+    "Swap two gems.": "Tausche zwei Edelsteine.",
+    "Start a chain reaction.": "Löse eine Kettenreaktion aus.",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Errichte ein Königreich mit mächtigen Mauern oder grabe mit der gegnerischen Armee Tunnel darunter. Welche Seite führst du an?",
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "Geh mit Spielgeldchips all-in oder hol dir den Pot mit einem Bluff beim No-Limit Texas Hold’em."
+  },
+  "nl": {
+    "Trailer": "Trailer",
+    "Close trailer": "Trailer sluiten"
+  },
+  "it": {
+    "Trailer": "Trailer",
+    "Or dig beneath it.": "Oppure scava sotto le mura.",
+    "One corn rocket.": "Un razzo di mais.",
+    "Reinvest the rent.": "Reinvesti gli affitti.",
+    "Eight racers.": "Otto piloti.",
+    "Sixteen racetracks.": "Sedici circuiti.",
+    "Take a seat.": "Prendi posto.",
+    "Can you checkmate in one move?": "Matto in una mossa?",
+    "Keep the ore moving.": "Continua a estrarre minerale.",
+    "Or bet all your chips?": "O punti tutte le fiches?",
+    "Break through the defense.": "Supera la difesa.",
+    "Aim for the goal.": "Mira alla porta.",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Costruisci un regno fortificato alla luce del sole o guida l’esercito rivale e scava sotto le mura. Quale schieramento sceglierai?"
+  },
+  "vi": {
+    "Trailer": "Trailer"
+  },
+  "oc": {
+    "Trailer": "Tràiler",
+    "Close trailer": "Barrar lo tràiler"
+  },
+  "da": {
+    "Trailer": "Trailer"
+  },
+  "br": {
+    "Trailer": "Trailer",
+    "Close trailer": "Serriñ an trailer",
+    "Watch trailer": "Gwelet an trailer"
+  },
+  "fur": {
+    "Trailer": "Trailer",
+    "Close trailer": "Sierâ il trailer",
+    "Watch trailer": "Viôt il trailer"
+  },
+  "el": {
+    "Trailer": "Τρέιλερ"
+  },
+  "sq": {
+    "Trailer": "Trailer",
+    "Close trailer": "Mbylle trailerin"
+  },
+  "hr": {
+    "Trailer": "Najava",
+    "Close trailer": "Zatvori najavu",
+    "Watch trailer": "Pogledajte najavu"
+  },
+  "rom": {
+    "Trailer": "Trailer",
+    "Close trailer": "Phande o trailer"
+  },
+  "qu": {
+    "Trailer": "Tráiler",
+    "Close trailer": "Trailerta wichqay"
+  },
+  "gn": {
+    "Trailer": "Tráiler",
+    "Close trailer": "Omboty tráiler",
+    "One corn rocket.": "Peteĩ cohete avatígui."
+  },
+  "ay": {
+    "Trailer": "Tráiler",
+    "Close trailer": "Tráiler jist’antaña"
+  },
+  "vec": {
+    "Trailer": "Trailer",
+    "Close trailer": "Sara el trailer"
+  },
+  "lij": {
+    "Trailer": "Trailer",
+    "Close trailer": "Serra o trailer"
+  },
+  "lmo": {
+    "Trailer": "Trailer",
+    "Close trailer": "Serra el trailer"
+  },
+  "scn": {
+    "Trailer": "Trailer",
+    "Close trailer": "Chiudi lu trailer",
+    "Watch trailer": "Talìa lu trailer"
+  },
+  "lt": {
+    "Trailer": "Anonsas",
+    "Close trailer": "Uždaryti anonsą"
+  },
+  "lv": {
+    "Trailer": "Treileris",
+    "Close trailer": "Aizvērt treileri",
+    "Move your rook to a8.": "Pārvieto torni uz a8."
+  },
+  "nb": {
+    "Trailer": "Trailer",
+    "Close trailer": "Lukk traileren"
+  },
+  "pl": {
+    "Trailer": "Zwiastun",
+    "Close trailer": "Zamknij zwiastun"
+  },
+  "cs": {
+    "Trailer": "Trailer",
+    "Close trailer": "Zavřít trailer"
+  },
+  "ro": {
+    "Trailer": "Trailer",
+    "Close trailer": "Închide trailerul"
+  },
+  "es": {
+    "Or dig beneath it.": "O cava bajo sus murallas.",
+    "One corn rocket.": "Un cohete de maíz.",
+    "Keep the elevators moving.": "¡Que no paren los ascensores!",
+    "Meet your first tenants.": "Conoce a tus primeros inquilinos.",
+    "Reinvest the rent.": "Reinvierte lo que cobras de alquiler.",
+    "Eight racers.": "Ocho pilotos.",
+    "Sixteen racetracks.": "Dieciséis circuitos.",
+    "Choose a place to settle.": "Elige dónde asentarte.",
+    "Attract a crowd.": "Llena el parque de gente.",
+    "Did you hire a cleaner?": "¿Contrataste personal de limpieza?",
+    "Take a seat.": "Toma asiento.",
+    "Can you checkmate in one move?": "¿Mate en una jugada?",
+    "Move your rook to a8.": "Lleva la torre a a8.",
+    "Keep the ore moving.": "¡Que no pare de subir el mineral!",
+    "Or bet all your chips?": "¿O te juegas todas tus fichas?",
+    "Aim for the goal.": "Apunta a la portería.",
+    "Can you score?": "¿Marcarás gol?",
+    "Start a chain reaction.": "Desata una reacción en cadena.",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Levanta un reino amurallado bajo el sol o dirige al ejército rival y cava túneles bajo sus murallas. ¿Qué bando elegirás?",
+    "Switch between light and dark to absorb enemy fire, then flip back to land a devastating spell.": "Alterna entre luz y oscuridad para absorber los ataques enemigos. Vuelve a cambiar para lanzar un hechizo devastador.",
+    "The Cold War turns hot. Choose one of 75 armies and bring tanks, ships and aircraft to the front.": "La Guerra Fría estalla en combate. Elige uno de los 75 ejércitos y lleva tanques, barcos y aviones al frente.",
+    "Go all in with play-money chips or bluff your way to the pot in no-limit Texas Hold’em.": "¿Te lo juegas todo o vas de farol? Llévate el bote en una partida de Texas Hold’em sin límite con fichas de dinero ficticio."
+  },
+  "fr": {
+    "Watch where it lands.": "Regardez où elle atterrit.",
+    "Keep the elevators moving.": "Faites tourner les ascenseurs.",
+    "Eight racers.": "Huit pilotes.",
+    "Sixteen racetracks.": "Seize circuits.",
+    "Who will rule the sewers?": "Qui régnera sur les égouts ?",
+    "Attract a crowd.": "Faites venir la foule.",
+    "Did you hire a cleaner?": "Et le personnel de nettoyage ?",
+    "Can you checkmate in one move?": "Mat en un coup ?",
+    "Move your rook to a8.": "Jouez la tour en a8.",
+    "Hire a mining crew.": "Recrutez des mineurs.",
+    "Keep the ore moving.": "Remontez le minerai sans relâche.",
+    "Or bet all your chips?": "Ou tout miser ?",
+    "Swap two gems.": "Échangez deux gemmes.",
+    "Another order filled.": "Encore une commande livrée.",
+    "Raise a walled kingdom in the sunlight or tunnel beneath it with a rival army. Which side will you lead?": "Bâtissez un royaume fortifié au soleil ou menez l’armée rivale sous ses remparts en creusant des tunnels. Quel camp choisirez-vous ?"
+  },
+  "co": {
+    "Dodge the swarm.": "Schiva u sciame.",
+    "One corn rocket.": "Un razzu di granone."
+  },
+  "id": {
+    "Sixteen racetracks.": "Enam belas lintasan balap.",
+    "Can you checkmate in one move?": "Skakmat dalam satu langkah?"
+  },
+  "min": {
+    "Sixteen racetracks.": "Anam baleh lintasan balap."
+  },
+  "eu": {
+    "Sixteen racetracks.": "Hamasei lasterketa-pista."
+  },
+  "gl": {
+    "Sixteen racetracks.": "Dezaseis circuítos."
+  },
+  "uk": {
+    "Sixteen racetracks.": "Шістнадцять гоночних трас.",
+    "Can you checkmate in one move?": "Мат за один хід?"
+  },
+  "ru": {
+    "Can you checkmate in one move?": "Мат в один ход?",
+    "Move your rook to a8.": "Ладья на a8.",
+    "Keep the ore moving.": "Не останавливайте подачу руды.",
+    "Break through the defense.": "Прорвите оборону.",
+    "Aim for the goal.": "Цельтесь в ворота.",
+    "Can you score?": "Забьёте гол?"
+  },
+  "hi": {
+    "Can you checkmate in one move?": "एक चाल में मात?",
+    "Move your rook to a8.": "हाथी को a8 पर ले जाएँ।",
+    "One overloaded elevator.": "एक लिफ्ट पर इतना बोझ!",
+    "Hire a mining crew.": "खनिकों की टीम बनाएँ।",
+    "Keep the ore moving.": "अयस्क की ढुलाई जारी रखें।",
+    "Break through the defense.": "रक्षा पंक्ति को भेदें।",
+    "Aim for the goal.": "गोल पर निशाना लगाएँ।",
+    "Can you score?": "क्या आप गोल कर पाएँगे?",
+    "Another order filled.": "एक और ऑर्डर पूरा!"
+  },
+  "se": {
+    "Move your rook to a8.": "♖ → a8"
   }
 }

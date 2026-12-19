@@ -12,7 +12,7 @@ const locales=localeCodes.map(code=>{
  return languages[code];
 });
 const switchLocale=localeCodes.find(code=>code!=='en'&&code!=='ar')||'fr';
-const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.webp':'image/webp','.json':'application/json'};
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.webp':'image/webp','.json':'application/json','.mp4':'video/mp4'};
 const server=createServer(async(req,res)=>{
  try{
   let path=new URL(req.url,'http://localhost').pathname;if(path.endsWith('/'))path+='index.html';
@@ -24,6 +24,21 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const base=`http://127.0.0.1:${server.address().port}`;
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
 const errors=[],failures=[];
+async function checkCaptions(page,arm,language){
+ await page.waitForFunction(()=>document.querySelector('video').currentTime>0);
+ const {track,cues,lines,active}=await page.locator('video').evaluate((video,arm)=>{
+  const t=video.textTracks[0];
+  return {
+   track:[video.textTracks.length,t.language,t.mode],
+   cues:Array.from(t.cues,cue=>[cue.startTime,cue.endTime,cue.text]),
+   lines:JSON.parse(document.getElementById('locale-data').textContent).trailers[arm],
+   active:t.activeCues[0]?.text,
+  };
+ },arm);
+ assert.deepEqual(track,[1,language,'showing']);
+ assert.deepEqual(cues,[[0,3,lines[0]],[3,6,lines[1]],[6,9.5,lines[2]]]);
+ assert.equal(active,lines[0]);
+}
 try{
  for(const width of widths){
   const context=await browser.newContext({viewport:{width,height:950},reducedMotion:'reduce'});
@@ -52,6 +67,13 @@ try{
     assert.equal(await page.locator('.featured-card a').count(),5);
     await page.locator('.more-games > summary').evaluate(summary=>summary.click());
     assert.equal(await page.locator('.game-tile:visible').count(),9);
+    assert.equal(await page.locator('.trailer-button:visible').count(),15);
+    assert.equal(await page.locator('video').getAttribute('src'),null);
+    const card=page.locator('[data-feature-arm]').first();
+    await card.locator('button').click();
+    await checkCaptions(page,await card.getAttribute('data-feature-arm'),locale.code);
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('video[src]',{state:'detached'});
    }
    await page.goto(base+prefix+'/privacy.html');
    assert.equal(await page.locator('html').getAttribute('lang'),locale.code);
@@ -71,8 +93,28 @@ try{
     assert.equal(await feature.getAttribute('href'),await source.evaluate(card=>(card.matches('a')?card:card.querySelector('a')).getAttribute('href')));
     assert.equal(await feature.locator('strong').textContent(),await source.locator('h3, .game-tile-name').textContent());
     assert.equal(await feature.locator('img').getAttribute('src'),await source.locator('img').getAttribute('src'));
+    assert.equal(await page.locator('.showcase .game-description').textContent(),await source.locator('.game-description').textContent());
+    const trigger=page.locator('.showcase .trailer-button');
+    await trigger.click();
+    await page.waitForSelector('.screening[open]');
+    assert.equal(await page.locator('#trailer-title').textContent(),await feature.locator('strong').textContent());
+    assert.equal(await page.locator('.screening a').getAttribute('href'),await feature.getAttribute('href'));
+    assert.equal(await page.locator('video').getAttribute('src'),'/trailers/'+arm.replaceAll('_','-')+'.mp4');
+    await checkCaptions(page,arm,'en');
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('video[src]',{state:'detached'});
+    assert.ok(await trigger.evaluate(button=>button===document.activeElement));
     assert.ok(!(await context.cookies()).some(cookie=>cookie.name==='sh_ab_feature_v2'));
    }
+   await page.goto(base+'/ar/');
+   await page.locator('.more-games > summary').click();
+   const tile=page.locator('.game-wall li').last();
+   await tile.locator('button').click();
+   await checkCaptions(page,await tile.getAttribute('data-feature-arm'),'ar');
+   assert.equal(await page.locator('#trailer-description').textContent(),await tile.locator('p').textContent());
+   assert.equal(await page.locator('.screening a').getAttribute('href'),await tile.locator('a').getAttribute('href'));
+   await page.locator('.dismiss').click();
+   await page.waitForSelector('dialog[open]',{state:'detached'});
   }
   await page.goto(base+'/ar/?ref=test#play');
   await page.locator('.language-picker summary').focus();await page.keyboard.press('Enter');

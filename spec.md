@@ -18,7 +18,7 @@ calls no API of its own; the only third-party runtime dependency is Google Analy
 | `style.css` | Shared styling and the privacy page shell |
 | `home.css` | Homepage layout, art-led hero, game cards, publishing panel and responsive styling |
 | `robots.txt` | Allows public pages and assets to search engines and AI search crawlers; excludes development tools and workspace documentation, and advertises the sitemap. |
-| `sitemap.xml` | Lists the English homepage/privacy policy and all 116 translated URLs (59 languages, 118 URLs); excludes prototypes, downloads, fragment links and authenticated subdomains. |
+| `sitemap.xml` | Lists the English homepage/privacy policy and all 134 translated URLs (68 languages, 136 URLs). Excludes prototypes, downloads, fragment links and authenticated subdomains. |
 | `llms.txt` | A concise public site guide with factual playing/publishing information and official links, including sign-in, age requirements and the payment roadmap. Supplementary discovery information, not an indexing or ranking guarantee. |
 | `img/observatory.webp`, `img/observatory-mobile.webp`, `img/observatory-mark.svg` | Wide hero artwork, a closer mobile crop, and the observatory mark used for navigation and favicons. |
 | `img/starhermit-social.svg`, `img/starhermit-social.png` | The observatory artwork and StarHermit wordmark composed into a 1200 × 630 social preview. Regenerate with `rsvg-convert img/starhermit-social.svg -o img/starhermit-social.png`. |
@@ -26,6 +26,9 @@ calls no API of its own; the only third-party runtime dependency is Google Analy
 | `bg.js` | The deep-space background: a single fullscreen WebGL shader pass — Hubble-palette nebula, parallax starfields, a spiral galaxy, and a black hole with accretion disk and gravitational lensing. The camera pans as the page scrolls and keeps gliding while idle. A **lite mode** for coarse-pointer or small screens uses a cheaper shader, a smaller render target and a capped frame rate that drops further when idle. Absent WebGL, the canvas simply stays out of the way. |
 | `img/*.webp` | Featured artwork for Crown & Chasm, Blind Magus, Turds, Sky Lobby and Iron Curtain: 1983, plus a retained Null Range asset. Committed as static assets rather than hotlinked from the API: the API's `/cover` falls back to a favicon or a placeholder for games without one, and original covers can be large PNGs. |
 | `img/games/*.webp` | Game-wall cover assets, 320px square (~16 KB each), named after the game's folder. They were cut from each game's own `cover=` art, or from its uploaded cover where the repo has none. |
+| `trailers/*.mp4` | Fourteen 12-second trailers cut from game captures and artwork, with original instrumental music and a branded title card. Each 960 × 540, 24 fps H.264/AAC file uses the card's `data-feature-arm` value with hyphens in place of underscores. |
+| `localization/trailers.json` | Three English caption lines per game, keyed by `data-feature-arm`. The localization build embeds the translated lines in each homepage's `#locale-data`. |
+| `trailers.js` | Connects the selected game to a shared native video dialog, its timed subtitles, description and localized play link. Runs after `experiment.js`. |
 | `downloads/StarHermit.exe` | Frozen at Windows 0.3.17: only for the self-update of Windows clients built before 2026-11-18, which accept only starhermit.com URLs (see `version.json`). The build they take reads `https://engine.starhermit.com/clients/version.json` from then on, so this file is never replaced. The download button links to the asset of the `windows` release on this repo (https://github.com/HypeDriven/starhermit.github.io/releases/download/windows/StarHermit.exe). |
 | `downloads/starhermit-client-linux-x86_64` | Frozen at Linux 0.1.17, as `StarHermit.exe`: the bare executable the self-updater of Linux clients built before 2026-11-18 swaps in. Not linked from the page. |
 | `downloads/version.json` | The frozen self-update manifest of clients built before 2026-11-18: `{"version","url","size","sha256"}` for `StarHermit.exe` at the top level (all the older Windows clients can read), plus `windows-x86_64` and `linux-x86_64` under `platforms`. Those builds had no macOS app self-update, so it has no `macos-app` entry. |
@@ -41,9 +44,12 @@ Client builds are never committed here. The download buttons link to GitHub rele
 
 1. **Hero** — a remote observatory tower takes its cues from a lighthouse keeper’s station. Midnight blue,
    ivory serif headings and the warmth of the tower’s amber window carry through to the library and publishing panel.
-   “Free online games” and **Browse Games** lead into the library, with a compact direct link to the featured game.
+   “Free online games” and **Browse Games** lead into the library. The featured game has artwork, a description, **Watch trailer** and **Play free**.
    The header offers Games, Developers, Sign In, and the language picker.
-2. **Game library** (`#play`) — five fixed covers plus nine more games in a native disclosure.
+2. **Game library** (`#play`) — five fixed cards plus nine more games in a native disclosure.
+   Each card offers a short description, a direct play link and a separate trailer button.
+   Video loads only after a visitor requests it. The dialog offers native controls, the game description and a play link that stays available if playback fails.
+   Closing the dialog releases the video and returns focus to the button. Without JavaScript the descriptions and game links remain available.
    The list is a November 18, 2026 snapshot filtered to live games with a production average of at least 2/5 and at least one rating.
    Every game link goes through `https://dashboard.starhermit.com/play/<game-id>`, which preserves the
    destination through sign-in and the Terms gate.
@@ -91,11 +97,11 @@ It must return a guild object with `"expires_at": null` — not a non-null date,
 
 ## Homepage A/B experiment
 
-The homepage uses solid navy surfaces with blue and violet accents and a filled light-blue Sign In button.
+The homepage uses navy surfaces with amber accents and a filled amber Sign In button.
 The remastered layout keeps a compact library and publishing panel. The privacy page retains the WebGL background.
 
 `experiment.js` gives all 14 homepage games an equal chance of appearing in the featured slot.
-Eligible browsers keep their assignment while other visitors get a random pick on each page load. The art, title, and direct play link change as a unit while the rest of the page
+Eligible browsers keep their assignment while other visitors get a random pick on each page load. The art, title, description, trailer and direct play link change as a unit while the rest of the page
 is fixed. The dashboard copy must ship first to record new-account conversion and game launches.
 The historical `hero_v2` enrollment closed November 9, 2026. See `experiments.md` for the current
 test window, preview URLs, GA4 events, rollout and analysis. Standard GA4 remains active.
@@ -168,8 +174,11 @@ The separately deployed developer wiki still has the original ten language editi
 existing localized routes for those languages and its English root for other editions; this change
 does not invent missing wiki routes or add translations to the dashboard/client repositories.
 
-Localized homepages use the same static game links, artwork and layout. The generated dictionaries
-retain the historical hero strings. Translation runs at build time, with no browser translation service.
+All 68 editions share the same artwork and video files. The player displays a native subtitle track in
+the page language, with lines starting at 0, 3 and 6 seconds and ending at the title card at 9.5 seconds.
+The chess subtitles sit beside the board. Game names and captured game interfaces remain as recorded.
+The site translates the captions, card descriptions and trailer controls at build time.
+The generated dictionaries retain the historical hero strings. No browser translation service is needed.
 
 Development tooling uses Node.js 22+, Python 3, and `npm ci`. `npm run localize` rebuilds offline from
 the cache; `npm run localize:refresh` sends changed public prose to Google Translate and updates it.
@@ -178,7 +187,7 @@ configured service identifier (Traditional Chinese uses `zh-TW`; Cantonese uses 
 URLs, document language, preferences, dashboard handoff and hreflang retain `zh-HK` and `yue-HK`.
 `npm test` checks all pages, links, anchors, downloads, metadata, game names, source freshness, and
 unchanged analytics/experiment code, plus region coverage, locale metadata, picker entries and sitemap
-parity. `npm run test:browser` checks desktop/mobile, all languages, the homepage, privacy, image flags, keyboard controls, saved preferences, and no-JavaScript access.
+parity. `npm run test:browser` checks desktop/mobile, all languages, the homepage, privacy, image flags, keyboard controls, saved preferences, no-JavaScript access and playback for each featured game assignment.
 Commit generated translations with any public copy changes. The site still publishes static files
 through GitHub Pages without an application build.
 

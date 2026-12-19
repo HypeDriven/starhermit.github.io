@@ -10,6 +10,7 @@ export const sha=s=>createHash('sha256').update(s).digest('hex');
 export const languages=JSON.parse(await readFile(resolve(root,'localization/languages.json'),'utf8'));
 export const regions=JSON.parse(await readFile(resolve(root,'localization/regions.json'),'utf8'));
 const overrides=JSON.parse(await readFile(resolve(root,'localization/overrides.json'),'utf8'));
+export const trailers=JSON.parse(await readFile(resolve(root,'localization/trailers.json'),'utf8'));
 // The separately deployed wiki currently provides only the original ten languages.
 const wikiLanguages=new Set(['en','zh-CN','hi','es','ar','fr','bn','pt','id','ur']);
 const protectedNames=new Set(['STAR','HERMIT','STARHERMIT','StarHermit','Crown & Chasm','Blind Magus','Null Range','Turds','Sky Lobby','Iron Curtain: 1983','Hype Driven Development Inc.','Google','GitHub','Discord','Windows','Linux','macOS','Android','WebAssembly','OAuth']);
@@ -74,6 +75,7 @@ function decorate(source,lang,url,strings,t){
  const prefix=lang==='en'?'':'/'+lang;
  const alternates=Object.values(languages).map(l=>`<link rel="alternate" hreflang="${l.code}" href="https://starhermit.com${localizedURL(l.code,url)}">`).join('\n');
  const data={code:lang,dir:languages[lang].dir,source:url,languages:Object.keys(languages),strings};
+ if(url==='/')data.trailers=Object.fromEntries(Object.entries(trailers).map(([arm,lines])=>[arm,lines.map(t)]));
  // Preference restoration runs before analytics and experiment enrollment on the English homepage.
  const preference=lang==='en'&&url==='/'?`<script>try { var preferred=localStorage.getItem('starhermit-language'); if (${JSON.stringify(Object.keys(languages).filter(c=>c!=='en'))}.includes(preferred) && (location.pathname==='/'||location.pathname==='/index.html')) location.replace('/'+preferred+'/'+location.search+location.hash); } catch (_) {}</script>`:'';
  const head=`${lang!=='en'?'<base href="/">':''}${preference}\n${alternates}\n<link rel="alternate" hreflang="x-default" href="https://starhermit.com${url}">\n<link rel="stylesheet" href="/localization.css?v=2">\n<script id="locale-data" type="application/json">${JSON.stringify(data).replaceAll('<','\\u003c')}</script>`;
@@ -93,6 +95,7 @@ function decorate(source,lang,url,strings,t){
 const [mode,location]=process.argv.slice(2);
 if(mode==='prepare'){
  const {pages,strings}=await corpus();
+ strings.push(...Object.values(trailers).flat());
  await writeFile(location,JSON.stringify({languages:Object.values(languages).filter(l=>l.code!=='en'),strings,protected_names:[...protectedNames].filter(name=>!['STAR','HERMIT'].includes(name)).sort()},null,2)+'\n');
  console.log(`${pages.length} public pages plus all four hero variants: ${strings.length} translation segments (${strings.join('').length} characters)`);
 }else if(mode==='render'){

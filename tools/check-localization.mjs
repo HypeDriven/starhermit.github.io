@@ -2,8 +2,11 @@ import assert from 'node:assert/strict';
 import { access, readFile } from 'node:fs/promises';
 import { parseHTML } from 'linkedom';
 import { resolve } from 'node:path';
-import { root, languages, regions, corpus, sha } from './localize.mjs';
+import { root, languages, regions, corpus, sha, trailers } from './localize.mjs';
 const {pages,strings}=await corpus();
+const arms=[...pages[0].document.querySelectorAll('[data-feature-arm]')].map(card=>card.dataset.featureArm);
+assert.deepEqual(Object.keys(trailers).sort(),arms.sort());
+for(const arm of arms)await access(resolve(root,'trailers',arm.replaceAll('_','-')+'.mp4'));
 const gameTitles=[...pages[0].document.querySelectorAll('.featured-card h3,.game-tile-name')].map(e=>e.textContent.trim());
 const preservedNames=['StarHermit','STARHERMIT','Hype Driven Development Inc.','Google','GitHub','Discord','Windows','Linux','macOS','Android','WebAssembly','OAuth',...gameTitles];
 const manifest=JSON.parse(await readFile(resolve(root,'localization/manifest.json'),'utf8'));
@@ -48,6 +51,19 @@ for(const lang of Object.keys(languages))for(const page of pages){
  const config=JSON.parse(document.querySelector('#locale-data').textContent);
  assert.equal(config.code,lang);assert.equal(config.source,page.url);
  assert.deepEqual(config.languages,languageCodes);
+ if(page.url==='/'){
+  assert.deepEqual(Object.keys(config.trailers).sort(),arms);
+  for(const arm of arms){
+   const lines=config.trailers[arm];
+   assert.equal(lines.length,3);
+   if(lang==='en')assert.deepEqual(lines,trailers[arm]);
+   lines.forEach((line,i)=>{
+    assert.ok(typeof line==='string'&&line.trim()&&!/ZXQ\d+QXZ|undefined/.test(line),`${lang}: invalid caption for ${arm}`);
+    // The month and year are identical in several languages.
+    if(lang!=='en'&&trailers[arm][i]!=='September 1983.')assert.notEqual(line,trailers[arm][i],`${lang}: untranslated caption for ${arm}`);
+   });
+  }
+ }
  if(lang!=='en'){
   assert.equal(document.documentElement.getAttribute('dir'),languages[lang].dir);
   assert.ok(document.querySelector('.english-original'));
