@@ -616,7 +616,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "登上你的船。",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "扫描遥远的世界。",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "跟随信号。",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "与角色聊天并选择故事的展开方式。"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "与角色聊天并选择故事的展开方式。",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "如果Android提示该应用程序不兼容，请下载32位版本"
   },
   "hi": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "अंग्रेजी से मशीन-अनुवादित।",
@@ -1235,7 +1236,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "अपने जहाज़ पर चढ़ो.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "दूर की दुनिया को स्कैन करें।",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "संकेत का पालन करें.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "पात्रों के साथ चैट करें और चुनें कि आपकी कहानी कैसे सामने आती है।"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "पात्रों के साथ चैट करें और चुनें कि आपकी कहानी कैसे सामने आती है।",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "यदि Android कहता है कि ऐप संगत नहीं है, तो 32-बिट संस्करण डाउनलोड करें"
   },
   "es": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traducido automáticamente del inglés.",
@@ -1854,7 +1856,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Sube a bordo de tu barco.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Escanea mundos distantes.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Sigue la señal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatea con personajes y elige cómo se desarrolla tu historia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatea con personajes y elige cómo se desarrolla tu historia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Si Android dice que la aplicación no es compatible, descargue la versión de 32 bits"
   },
   "ar": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "مترجم آليًا من الإنجليزية.",
@@ -2473,7 +2476,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "اصعد على متن سفينتك.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "مسح العوالم البعيدة.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "اتبع الإشارة.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "قم بالدردشة مع الشخصيات واختر كيف تتكشف قصتك."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "قم بالدردشة مع الشخصيات واختر كيف تتكشف قصتك.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "إذا أشار Android إلى أن التطبيق غير متوافق، فقم بتنزيل الإصدار 32 بت"
   },
   "fr": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduit automatiquement de l'anglais.",
@@ -3092,7 +3096,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Montez à bord de votre navire.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scannez des mondes lointains.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Suivez le signal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Discutez avec les personnages et choisissez le déroulement de votre histoire."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Discutez avec les personnages et choisissez le déroulement de votre histoire.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Si Android indique que l'application n'est pas compatible, téléchargez la version 32 bits"
   },
   "bn": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "ইংরেজি থেকে মেশিন-অনুবাদিত।",
@@ -3711,7 +3716,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "একটি গাড়ী চয়ন করুন.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "এটা চালু করুন!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "আপনার ট্যাঙ্ক চয়ন করুন.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "অক্ষরের সাথে চ্যাট করুন এবং আপনার গল্প কীভাবে প্রকাশ পায় তা চয়ন করুন।"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "অক্ষরের সাথে চ্যাট করুন এবং আপনার গল্প কীভাবে প্রকাশ পায় তা চয়ন করুন।",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "যদি Android বলে অ্যাপটি সামঞ্জস্যপূর্ণ নয়, তাহলে 32-বিট সংস্করণ ডাউনলোড করুন"
   },
   "pt": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduzido automaticamente do inglês.",
@@ -4330,7 +4336,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Escolha um carro.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Inicie!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Escolha seu tanque.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Converse com personagens e escolha como sua história se desenrola."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Converse com personagens e escolha como sua história se desenrola.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android disser que o aplicativo não é compatível, baixe a versão de 32 bits"
   },
   "id": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Diterjemahkan mesin dari bahasa Inggris.",
@@ -4949,7 +4956,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Naiklah ke kapal Anda.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Pindai dunia yang jauh.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Ikuti sinyalnya.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol dengan karakter dan pilih bagaimana cerita Anda terungkap."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol dengan karakter dan pilih bagaimana cerita Anda terungkap.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Jika Android menyatakan aplikasi tidak kompatibel, unduh versi 32-bit"
   },
   "ur": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "انگریزی سے مشین کا ترجمہ۔",
@@ -5568,7 +5576,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "اپنے جہاز پر سوار ہوں۔",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "دور کی دنیا کو اسکین کریں۔",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "سگنل پر عمل کریں۔",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "کرداروں کے ساتھ چیٹ کریں اور منتخب کریں کہ آپ کی کہانی کیسے سامنے آتی ہے۔"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "کرداروں کے ساتھ چیٹ کریں اور منتخب کریں کہ آپ کی کہانی کیسے سامنے آتی ہے۔",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "اگر Android کہتا ہے کہ ایپ مطابقت نہیں رکھتی ہے تو 32 بٹ ورژن ڈاؤن لوڈ کریں"
   },
   "de": {
     "2975104784a401e3880e2215550e9490eda7e67db5fc2b35e1a244acb092ced3": "Web",
@@ -6176,7 +6185,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Wählen Sie ein Auto.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Starten Sie es!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Wählen Sie Ihren Tank.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatten Sie mit Charakteren und entscheiden Sie, wie sich Ihre Geschichte entwickelt."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatten Sie mit Charakteren und entscheiden Sie, wie sich Ihre Geschichte entwickelt.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Wenn Android angibt, dass die App nicht kompatibel ist, laden Sie die 32-Bit-Version herunter"
   },
   "ja": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "英語からの機械翻訳。",
@@ -6784,7 +6794,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "車を選びましょう。",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "起動してください！",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "タンクを選択してください。",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "キャラクターとチャットして、ストーリーの展開を選択します。"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "キャラクターとチャットして、ストーリーの展開を選択します。",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Android でアプリに互換性がないと表示された場合は、32 ビット バージョンをダウンロードしてください"
   },
   "nl": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Machinaal vertaald uit het Engels.",
@@ -7392,7 +7403,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Ga aan boord van uw schip.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scan verre werelden.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Volg het signaal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat met personages en kies hoe jouw verhaal zich ontvouwt."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat met personages en kies hoe jouw verhaal zich ontvouwt.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Als Android zegt dat de app niet compatibel is, download dan de 32-bits versie"
   },
   "it": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tradotto automaticamente dall'inglese.",
@@ -8000,7 +8012,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Sali a bordo della tua nave.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scansiona mondi lontani.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Segui il segnale.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatta con i personaggi e scegli come si svolge la tua storia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatta con i personaggi e scegli come si svolge la tua storia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android dice che l'app non è compatibile, scarica la versione a 32 bit"
   },
   "fi": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Konekäännetty englannista.",
@@ -8608,7 +8621,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Nouse laivallesi.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Selaa kaukaisia ​​maailmoja.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Seuraa signaalia.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Keskustele hahmojen kanssa ja valitse, miten tarinasi etenee."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Keskustele hahmojen kanssa ja valitse, miten tarinasi etenee.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Jos Android sanoo, että sovellus ei ole yhteensopiva, lataa 32-bittinen versio"
   },
   "sv": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Maskinöversatt från engelska.",
@@ -9216,7 +9230,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Gå ombord på ditt skepp.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skanna avlägsna världar.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Följ signalen.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatta med karaktärer och välj hur din berättelse utvecklas."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatta med karaktärer och välj hur din berättelse utvecklas.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Om Android säger att appen inte är kompatibel, ladda ner 32-bitarsversionen"
   },
   "et": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Inglise keelest masintõlge.",
@@ -9824,7 +9839,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Minge oma laevale.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skannige kaugeid maailmu.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Järgige signaali.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Vestelge tegelastega ja valige, kuidas teie lugu edasi areneb."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Vestelge tegelastega ja valige, kuidas teie lugu edasi areneb.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Kui Android ütleb, et rakendus ei ühildu, laadige alla 32-bitine versioon"
   },
   "vi": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Máy dịch từ tiếng Anh.",
@@ -10432,7 +10448,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Chọn một chiếc xe hơi.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Khởi động nó!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Chọn xe tăng của bạn.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Trò chuyện với các nhân vật và chọn cách câu chuyện của bạn diễn ra."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Trò chuyện với các nhân vật và chọn cách câu chuyện của bạn diễn ra.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Nếu Android báo ứng dụng không tương thích, hãy tải xuống phiên bản 32 bit"
   },
   "ms": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Diterjemah mesin daripada bahasa Inggeris.",
@@ -11040,7 +11057,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Naik kapal anda.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Imbas dunia yang jauh.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Ikut isyarat.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Berbual dengan watak dan pilih cara cerita anda terungkap."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Berbual dengan watak dan pilih cara cerita anda terungkap.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Jika Android mengatakan apl itu tidak serasi, muat turun versi 32-bit"
   },
   "ta": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "இயந்திரம் ஆங்கிலத்தில் இருந்து மொழிபெயர்க்கப்பட்டது.",
@@ -11648,7 +11666,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "ஒரு காரைத் தேர்ந்தெடுங்கள்.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "அதை துவக்கவும்!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "உங்கள் தொட்டியைத் தேர்ந்தெடுக்கவும்.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "கதாபாத்திரங்களுடன் அரட்டையடித்து, உங்கள் கதை எவ்வாறு வெளிவருகிறது என்பதைத் தேர்வுசெய்யவும்."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "கதாபாத்திரங்களுடன் அரட்டையடித்து, உங்கள் கதை எவ்வாறு வெளிவருகிறது என்பதைத் தேர்வுசெய்யவும்.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "பயன்பாடு இணக்கமாக இல்லை என்று Android கூறினால், 32-பிட் பதிப்பைப் பதிவிறக்கவும்"
   },
   "zh-HK": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "從英語機器翻譯。",
@@ -12256,7 +12275,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "選擇一輛車。",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "啟動它！",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "選擇你的坦克。",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "與角色聊天並選擇故事的展開方式。"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "與角色聊天並選擇故事的展開方式。",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "如果Android提示應用程式不相容，請下載32位元版本"
   },
   "yue-HK": {
     "2975104784a401e3880e2215550e9490eda7e67db5fc2b35e1a244acb092ced3": "網絡",
@@ -12864,7 +12884,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "上你架船。",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "掃描遠方嘅世界。",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "跟住個訊號去。",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "同角色傾偈，然後揀你嘅故事點樣展開。"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "同角色傾偈，然後揀你嘅故事點樣展開。",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "如果 Android 話個應用程式唔兼容，就下載32位元版本"
   },
   "ca": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduït automàticament de l'anglès.",
@@ -13472,7 +13493,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Tria un cotxe.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Llança'l!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Tria el teu tanc.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Xateja amb els personatges i tria com es desenvolupa la teva història."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Xateja amb els personatges i tria com es desenvolupa la teva història.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Si Android diu que l'aplicació no és compatible, descarregueu la versió de 32 bits"
   },
   "eu": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Ingelesetik automatikoki itzulita.",
@@ -14080,7 +14102,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Aukeratu auto bat.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Abiarazi!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Aukeratu zure depositua.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Txateatu pertsonaiekin eta aukeratu zure istorioa nola garatzen den."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Txateatu pertsonaiekin eta aukeratu zure istorioa nola garatzen den.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Android-k aplikazioa ez dela bateragarria esaten badu, deskargatu 32 biteko bertsioa"
   },
   "gl": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tradución automática do inglés.",
@@ -14688,7 +14711,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Sube ao teu barco.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Explora mundos distantes.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Siga o sinal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatea cos personaxes e escolle como se desenvolve a túa historia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatea cos personaxes e escolle como se desenvolve a túa historia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android di que a aplicación non é compatible, descarga a versión de 32 bits"
   },
   "oc": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduch automatic de l'anglés.",
@@ -15296,7 +15320,8 @@
     "ef0b6ffe0654dd79a56a54031f6fd13afae9f19cdde664cd7e9d3f3b37d45f47": "Traçatz un bucle e corretz a l'ostal per revendicar la tèrra dedins. Demòra tròp longtemps defòra e un rival pòt talhar ton camin.",
     "ada8fec56f28ba8118238b140e330f132fec5f2d8d3e53cb62f5585df1d8bc06": "Jogar a Spectrum Orbs gratuitament",
     "4426c163e091bd8f2b90f955ab91fd0baa25472a3c3a72c61c68b7d706a8b8a3": "Triar las sfèras incandescentas en tubs per color. Podètz desliurar pro d'espaci per acabar l'enjòc?",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Charratz amb los personatges e causissètz cossí se desvolopa vòstra istòria."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Charratz amb los personatges e causissètz cossí se desvolopa vòstra istòria.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android ditz que l'aplicacion es pas compatibla, telecargatz la version 32 bits"
   },
   "fy": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Machine-oerset út it Ingelsk.",
@@ -15904,7 +15929,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Board jo skip.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scan fiere wrâlden.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Folgje it sinjaal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Petear mei karakters en kies hoe't jo ferhaal him ûntjout."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Petear mei karakters en kies hoe't jo ferhaal him ûntjout.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "As Android seit dat de app net kompatibel is, download dan de 32-bit ferzje"
   },
   "li": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Masjien vertaald oet ‘t Ingels.",
@@ -16512,7 +16538,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Gaon aan boord vaan eur sjeep.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scan aafgelege werelde.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Volg ‘t signaal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat mit personages en kies wie dien verhaol zich ontwikkelt."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat mit personages en kies wie dien verhaol zich ontwikkelt.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Es Android zeet dat de app neet compatibel is, download dan de 32-bit versie"
   },
   "da": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Maskinoversat fra engelsk.",
@@ -17120,7 +17147,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Gå ombord på dit skib.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scan fjerne verdener.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Følg signalet.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat med karakterer og vælg, hvordan din historie udfolder sig."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat med karakterer og vælg, hvordan din historie udfolder sig.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Hvis Android siger, at appen ikke er kompatibel, skal du downloade 32-bit versionen"
   },
   "br": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Troet dre ardivink diwar ar saozneg.",
@@ -17728,7 +17756,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Dibab ur c'harr.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Lañsit anezhañ !",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Dibabit ho tank.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Flapañ gant an dudennoù ha dibab penaos e vo displeget ho istor."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Flapañ gant an dudennoù ha dibab penaos e vo displeget ho istor.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Ma lavar Android n'eo ket kenglotus an arload, pellgargit ar stumm 32 bit"
   },
   "co": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduttu in macchina da l'inglese.",
@@ -18336,7 +18365,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Imbarcate in a vostra nave.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scannà mondi distanti.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Segui u signale.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat cù i caratteri è sceglite cumu si sviluppa a vostra storia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat cù i caratteri è sceglite cumu si sviluppa a vostra storia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android dice chì l'app ùn hè micca cumpatibile, scaricate a versione 32-bit"
   },
   "fur": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tradusût a machine dal inglês.",
@@ -18944,7 +18974,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Imbarcâ la tô nâf.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scansionâ monts lontans.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Segui il segnâl.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Cjacarâ cui personaçs e sielzi come che e si disvilupe la tô storie."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Cjacarâ cui personaçs e sielzi come che e si disvilupe la tô storie.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android al dîs che la aplicazion no je compatibile, scaricâ la version a 32 bit"
   },
   "sl": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Strojno prevedeno iz angleščine.",
@@ -19552,7 +19583,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Izberite avto.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Zaženi ga!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Izberite svoj rezervoar.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Klepetajte z liki in izberite, kako se bo vaša zgodba odvijala."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Klepetajte z liki in izberite, kako se bo vaša zgodba odvijala.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Če Android pravi, da aplikacija ni združljiva, prenesite 32-bitno različico"
   },
   "el": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Μηχανική μετάφραση από τα αγγλικά.",
@@ -20160,7 +20192,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Επιβιβαστείτε στο πλοίο σας.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Σάρωση μακρινών κόσμων.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Ακολουθήστε το σήμα.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Συζητήστε με χαρακτήρες και επιλέξτε πώς θα εξελιχθεί η ιστορία σας."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Συζητήστε με χαρακτήρες και επιλέξτε πώς θα εξελιχθεί η ιστορία σας.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Εάν το Android λέει ότι η εφαρμογή δεν είναι συμβατή, κάντε λήψη της έκδοσης 32 bit"
   },
   "sq": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Përkthyer me makinë nga anglishtja.",
@@ -20768,7 +20801,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Hipni në anijen tuaj.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skanoni botët e largëta.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Ndiqni sinjalin.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Bisedoni me personazhet dhe zgjidhni se si shpaloset historia juaj."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Bisedoni me personazhet dhe zgjidhni se si shpaloset historia juaj.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Nëse Android thotë se aplikacioni nuk është i pajtueshëm, shkarkoni versionin 32-bit"
   },
   "hr": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Strojni prijevod s engleskog.",
@@ -21376,7 +21410,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Odaberite auto.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Pokreni ga!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Odaberite svoj spremnik.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Razgovarajte s likovima i odaberite kako će se vaša priča odvijati."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Razgovarajte s likovima i odaberite kako će se vaša priča odvijati.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Ako Android kaže da aplikacija nije kompatibilna, preuzmite 32-bitnu verziju"
   },
   "rom": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Mašinako-traducime katar i anglikani ćhib.",
@@ -21984,7 +22019,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Alosar jekh mašina.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Putar les!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Alosar tiro tanko.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Vorbin e personaʒurenθar thaj alosar sar ka źal tumari paramìći."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Vorbin e personaʒurenθar thaj alosar sar ka źal tumari paramìći.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Te o Android phenel kaj i app na si kompatibilno, tele lel i 32-bit verzia"
   },
   "se": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Mašiidnajorgaluvvon eaŋgalasgielas.",
@@ -22592,7 +22628,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Váldde fatnasa.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skannet guhkkin eret máilmmiid.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Čuovo signála.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ságastalle persovnnaiguin ja vállje mo du muitalus ovdána."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ságastalle persovnnaiguin ja vállje mo du muitalus ovdána.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Jus Android dadjá ahte prográmma ii leat kompatibel, de viežžat 32-bit veršuvnna"
   },
   "jv": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Mesin-diterjemahake saka Inggris.",
@@ -23200,7 +23237,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Numpak kapalmu.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Pindai jagad sing adoh.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Tindakake sinyal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol karo karakter lan pilih carane crita sampeyan mbukak."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol karo karakter lan pilih carane crita sampeyan mbukak.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Yen Android ujar manawa app ora kompatibel, download versi 32-bit"
   },
   "su": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Mesin-ditarjamahkeun tina basa Inggris.",
@@ -23808,7 +23846,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Milih mobil.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Ngajalankeun éta!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Pilih tank anjeun.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol jeung karakter tur pilih kumaha carita anjeun unfolds."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol jeung karakter tur pilih kumaha carita anjeun unfolds.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Upami Android nyarios yén aplikasina henteu cocog, unduh versi 32-bit"
   },
   "mad": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "èterjemahaghi mesin dâri bhâsa Inggris.",
@@ -24416,7 +24455,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Naek ka kapalna ba'na.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Pindai dunnyah sè jhâu.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Toro' sinyal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Acaca sareng tokoh bân pilih cara carètana èmolaè."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Acaca sareng tokoh bân pilih cara carètana èmolaè.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Manabi Android ngoca' jhâ' aplikasi panèka ta' kompatibel, download versi 32-bit"
   },
   "min": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Ditarjamahan jo masin dari bahaso Inggirih.",
@@ -25024,7 +25064,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Piliah oto.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Lancarkanlah!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Piliah tanki awak.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Mangobrol jo tokoh-tokoh dan piliah baa carito Sanak balangsuang."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Mangobrol jo tokoh-tokoh dan piliah baa carito Sanak balangsuang.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Kalau Android mangatokan aplikasi indak kompatibel, unduh versi 32-bit ."
   },
   "ban": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Katerjemahang antuk mesin saking basa Inggris.",
@@ -25632,7 +25673,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Pilih mobil.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Luncarang!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Pilih tangki Sametoné.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol sareng tokoh lan pilih sapunapi carita Sametoné mamargi."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol sareng tokoh lan pilih sapunapi carita Sametoné mamargi.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Yéning Android maosang aplikasi punika nénten kompatibel, unduh versi 32-bit"
   },
   "ace": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Meusén-geuterjeumah nibak basa Inggréh.",
@@ -26240,7 +26282,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Pileh saboh moto.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Peuhah nyan!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Pileh tangki droe.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat ngon tokoh-tokoh dan pileh kiban cara calitra droeneuh meulangsong."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat ngon tokoh-tokoh dan pileh kiban cara calitra droeneuh meulangsong.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Meunyo Android jipeugah app nyan hana kompatibel, neu-download versi 32-bit ."
   },
   "bbc": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Diterjemahon mesin sian hata Inggris.",
@@ -26848,7 +26891,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Pillit ma mobil.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Luncurhon ma!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Pillit ma tangki muna.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Manghatai dohot angka tokoh jala pillit ma songon dia ceritamuna."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Manghatai dohot angka tokoh jala pillit ma songon dia ceritamuna.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Molo didok Android aplikasi i ndang cocok, unduh ma versi 32 bit ."
   },
   "mak": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Niterjemahkan mesin battu ri bahasa inggris.",
@@ -27456,7 +27500,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Nai' ri kappala'nu.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Pindai lino bellaya.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Turuki anjo sinyal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "A'bicara siagang tokoh-tokoh siagang ammilei antekamma batena caritanu a'la'bang."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "A'bicara siagang tokoh-tokoh siagang ammilei antekamma batena caritanu a'la'bang.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Punna Android angkana anjo aplikasia tena na cocok, download versi 32-bit"
   },
   "bew": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Diterjemahin mesin dari bahasa Inggris.",
@@ -28064,7 +28109,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Naik ke kapal lu.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Pindai dunia yang jauh.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Ikuti sinyalnye.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol ama karakter dan pilih gimane cerita lu berlangsung."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ngobrol ama karakter dan pilih gimane cerita lu berlangsung.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Kalo Android bilang aplikasinye kagak kompatibel, unduh versi 32-bitnye"
   },
   "hmn": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tshuab txhais los ntawm Lus Askiv.",
@@ -28672,7 +28718,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Nkoj nkoj.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Tshawb xyuas lub ntiaj teb nyob deb.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Ua raws li lub teeb liab.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Tham nrog cov cim thiab xaiv seb koj zaj dab neeg nthuav tawm li cas."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Tham nrog cov cim thiab xaiv seb koj zaj dab neeg nthuav tawm li cas.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Yog tias Android hais tias lub app tsis sib xws, rub tawm 32-ntsis version"
   },
   "km": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "ម៉ាស៊ីនបកប្រែពីភាសាអង់គ្លេស។",
@@ -29280,7 +29327,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "ឡើងលើកប៉ាល់របស់អ្នក។",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "ស្កេនពិភពលោកឆ្ងាយ។",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "ធ្វើតាមសញ្ញា។",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "ជជែកជាមួយតួអង្គ ហើយជ្រើសរើសរបៀបដែលរឿងរបស់អ្នកលាតត្រដាង។"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "ជជែកជាមួយតួអង្គ ហើយជ្រើសរើសរបៀបដែលរឿងរបស់អ្នកលាតត្រដាង។",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "ប្រសិនបើ Android និយាយថាកម្មវិធីមិនត្រូវគ្នាទេ សូមទាញយកកំណែ 32 ប៊ីត"
   },
   "qu": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Inglés simimanta makinawan tikrasqa.",
@@ -29888,7 +29936,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Huk carrota akllay.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "¡Lanzarlo!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Tanqueykita akllay.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Personajekunawan rimay hinaspa akllay imayna willakuyniyki mastarikunanta."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Personajekunawan rimay hinaspa akllay imayna willakuyniyki mastarikunanta.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Sichus Android nin app mana tupaqchu, 32-bit kaqmanta uraykachiy"
   },
   "gn": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Ombohasa máquina-pe inglés-gui.",
@@ -30496,7 +30545,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Eiporavo peteĩ mba’yrumýi.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "¡Emoñepyrũ!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Eiporavo nde tanque.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Eñemongeta umi personaje ndive ha eiporavo mba’éichapa ojedespliega ne rembiasakue."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Eñemongeta umi personaje ndive ha eiporavo mba’éichapa ojedespliega ne rembiasakue.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Android he’íramo pe app ndojoguerahái, emboguejy pe versión 32 bits"
   },
   "ay": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Inglés arut maquinat jaqukipata.",
@@ -31104,7 +31154,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Barcomar mantañamawa.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Jaya pachanaka escanear.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Uka señalar arktañamawa.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Jaqinakamp aruskipt’añamawa ukat kunjams sarnaqäwimax uñstaspa uk ajlliñamawa."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Jaqinakamp aruskipt’añamawa ukat kunjams sarnaqäwimax uñstaspa uk ajlliñamawa.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Android ukax app ukax janiw askïkiti sasin saspa ukhax 32 bits uka versión ukar apkatañamawa"
   },
   "vec": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tradotto automatico da l'inglese.",
@@ -31712,7 +31763,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Sèłi na machina.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Lansa!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Scegli el vostro serbatoio.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ciacoła coi personagi e scegli come che ła se svolge ła storia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Ciacoła coi personagi e scegli come che ła se svolge ła storia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android el dise che l’app no ​​ła xe conpatìbiłe, scarica ła version a 32 bit"
   },
   "lij": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduto à machina da l'ingleise.",
@@ -32320,7 +32372,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Sceglie unna machina.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Lansâlo!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Scegli o seu serbatoio.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chattâ co-i personaggi e çerne comme se desgheugge a vòstra stöia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chattâ co-i personaggi e çerne comme se desgheugge a vòstra stöia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android o dixe che l'app a no l'é compatibile, scarica a verscion à 32 bit"
   },
   "lmo": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tradott a machina dal inglès.",
@@ -32928,7 +32981,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Imbarcà la tò barca.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scansiona i mund luntani.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Segui el segnal.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Parla cunt i personagg e scegli cuma se svilupa la tò storia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Parla cunt i personagg e scegli cuma se svilupa la tò storia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Se Android dis che l’app l’è minga cumpatibil, scarica la versiun a 32 bit"
   },
   "scn": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Traduttu a màchina di l'inglisi.",
@@ -33536,7 +33590,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Imbarcati ntâ vostra navi.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scansiona munni luntani.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Segui lu signali.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chiacchiari cchî pirsunaggi e scègghiri comu si sviluppa la tò storia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chiacchiari cchî pirsunaggi e scègghiri comu si sviluppa la tò storia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Si Android dici ca l'app nun è cumpatibbili, scarica la virsioni a 32 bit"
   },
   "lb": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Maschinn iwwersat aus Englesch.",
@@ -34144,7 +34199,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Wielt en Auto.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Lancéiere et!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Wielt Ären Tank.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat mat Personnagen a wielt wéi Är Geschicht entfalt."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat mat Personnagen a wielt wéi Är Geschicht entfalt.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Wann Android seet datt d'App net kompatibel ass, luet d'32-Bit Versioun erof"
   },
   "_meta": {
     "protected_names_hash": "f244b4958cf5660625d27fca4d12dfb2d57b47070130ff96fa3cfac69acfd7cf"
@@ -34725,7 +34781,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Садитесь на свой корабль.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Сканируйте далекие миры.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Следуйте сигналу.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Общайтесь с персонажами и выбирайте, как будет развиваться ваша история."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Общайтесь с персонажами и выбирайте, как будет развиваться ваша история.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Если Android сообщает, что приложение несовместимо, загрузите 32-разрядную версию."
   },
   "uk": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Автоматичний переклад з англійської.",
@@ -35143,7 +35200,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Сідайте на корабель.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Скануйте далекі світи.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Слідкуйте за сигналом.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Спілкуйтеся з героями та вибирайте, як розгортатиметься ваша історія."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Спілкуйтеся з героями та вибирайте, як розгортатиметься ваша історія.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Якщо Android каже, що програма несумісна, завантажте 32-розрядну версію"
   },
   "lt": {
     "fc227eeae64256784d2bee08258822137295995d857559ed27258aeae5322de3": "Įrenginys, naudojimas ir ryšiai",
@@ -35561,7 +35619,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Įlipkite į savo laivą.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Nuskaitykite tolimus pasaulius.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Sekite signalą.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Kalbėkitės su veikėjais ir pasirinkite, kaip klostysis jūsų istorija."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Kalbėkitės su veikėjais ir pasirinkite, kaip klostysis jūsų istorija.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Jei Android sako, kad programa nesuderinama, atsisiųskite 32 bitų versiją"
   },
   "lv": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Mašīntulkots no angļu valodas.",
@@ -35979,7 +36038,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Iekāp savā kuģī.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skenējiet tālās pasaules.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Sekojiet signālam.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Tērzējiet ar varoņiem un izvēlieties, kā attīstīsies jūsu stāsts."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Tērzējiet ar varoņiem un izvēlieties, kā attīstīsies jūsu stāsts.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Ja Android saka, ka lietotne nav saderīga, lejupielādējiet 32 ​​bitu versiju"
   },
   "nb": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Maskinoversatt fra engelsk.",
@@ -36397,7 +36457,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Gå ombord på skipet ditt.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skann fjerne verdener.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Følg signalet.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat med karakterer og velg hvordan historien din utfolder seg."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chat med karakterer og velg hvordan historien din utfolder seg.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Hvis Android sier at appen ikke er kompatibel, last ned 32-bitsversjonen"
   },
   "pl": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tłumaczenie maszynowe z języka angielskiego.",
@@ -36815,7 +36876,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Wybierz samochód.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Uruchom to!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Wybierz swój zbiornik.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Rozmawiaj z postaciami i decyduj, jak potoczy się Twoja historia."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Rozmawiaj z postaciami i decyduj, jak potoczy się Twoja historia.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Jeśli Android informuje, że aplikacja nie jest kompatybilna, pobierz wersję 32-bitową"
   },
   "cs": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Strojově přeloženo z angličtiny.",
@@ -37233,7 +37295,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Nastupte na svou loď.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Skenujte vzdálené světy.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Následujte signál.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatujte s postavami a vyberte si, jak se bude váš příběh vyvíjet."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Chatujte s postavami a vyberte si, jak se bude váš příběh vyvíjet.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Pokud Android říká, že aplikace není kompatibilní, stáhněte si 32bitovou verzi"
   },
   "ro": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Tradus automat din engleză.",
@@ -37651,7 +37714,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Urcați-vă nava.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Scanează lumi îndepărtate.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Urmați semnalul.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Discutați cu personajele și alegeți cum se desfășoară povestea dvs."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Discutați cu personajele și alegeți cum se desfășoară povestea dvs.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Dacă Android spune că aplicația nu este compatibilă, descărcați versiunea pe 32 de biți"
   },
   "ga": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Meaisín-aistrithe ón mBéarla.",
@@ -38069,7 +38133,8 @@
     "66f7f89e80d6a2ee9030fd377bb521c8aeca0261ea670ff0322b4d832560803a": "Bord do long.",
     "1867b8d682b2ec43d92e3781551fdad89a3c21f8a84fcad7a4e4227698ec0196": "Íosluchtaigh domhan i bhfad i gcéin.",
     "4c671a07646d704b9da6727e531efd6a24ea2db542864eb50220358a28ae8125": "Lean an comhartha.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Déan comhrá le carachtair agus roghnaigh conas a thagann do scéal chun cinn."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Déan comhrá le carachtair agus roghnaigh conas a thagann do scéal chun cinn.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Má deir Android nach bhfuil an aip comhoiriúnach, íoslódáil an leagan 32-giotán"
   },
   "bg": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "Машинен превод от английски.",
@@ -38487,7 +38552,8 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "Изберете кола.",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "Стартирайте го!",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "Изберете своя резервоар.",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Разговаряйте с героите и изберете как да се развие вашата история."
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "Разговаряйте с героите и изберете как да се развие вашата история.",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "Ако Android казва, че приложението не е съвместимо, изтеглете 32-битовата версия"
   },
   "zh-TW": {
     "4f8db846e753b6680ba90896876aff787ad8c917b5f083555bcb850a88f38c76": "從英語機器翻譯。",
@@ -38905,6 +38971,7 @@
     "2117cd5285ce9ddc5e7ebea969dde17cda50f411c3f69be25139b42c71266166": "選擇一輛車。",
     "53f3fd38bea242f499ed2a04a146891e6326021c419bc8401dd2785323ea2f0a": "啟動它！",
     "39ca8ce0aae3d192993a135afcbddec838df9e58c62d523e3fb68ef78682bb32": "選擇你的坦克。",
-    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "與角色聊天並選擇故事的展開方式。"
+    "eb0434f33ce674db4f50e5439c406afeeb2560326f35ef12e202fd356cdc44df": "與角色聊天並選擇故事的展開方式。",
+    "c772840742cdc4baa779ddfe2787156fb22cfda00053c65bb4ed2770f3759951": "如果Android提示應用程式不相容，請下載32位元版本"
   }
 }
